@@ -1,0 +1,85 @@
+{
+  "project_name": "is3-noncombat-encounters",
+  "handoff_date": "2026-03-16",
+  "canonical_files": {
+    "events": "output/is3_noncombat_events_v27.json",
+    "events_compact_min": "output/is3_noncombat_events_v27_compact.min.json",
+    "image_manifest": "output/encounter_image_manifest.json",
+    "ocr_clean": "encounter_ocr.json",
+    "text_source": "source/로그라이크 인카운터 모음.txt",
+    "image_source_root": "source/인카운터-분활"
+  },
+  "stats": {
+    "room_count": 72,
+    "choice_count": 181,
+    "image_room_count": 72,
+    "ocr_key_count": 52,
+    "image_dir_count": 52,
+    "image_file_count": 277,
+    "empty_image_dirs": [
+      "인카운터_49"
+    ]
+  },
+  "flag_rules": {
+    "required_flag_rooms": [
+      {
+        "room_id": "is3_event_24_steadfast_knight",
+        "required_flags": [
+          "FLAG_KNIGHT_START"
+        ]
+      },
+      {
+        "room_id": "is3_event_26_heart_of_caerula",
+        "required_flags": [
+          "FLAG_ISLA_PHASE1"
+        ]
+      },
+      {
+        "room_id": "is3_event_27_hymn",
+        "required_flags": [
+          "FLAG_ISLA_PHASE1",
+          "FLAG_ISLA_LOCKED"
+        ]
+      }
+    ],
+    "granted_flag_choices": [
+      {
+        "room_id": "is3_event_23_madmans_obsession",
+        "choice_id": "rage",
+        "granted_flags": [
+          "FLAG_KNIGHT_START"
+        ]
+      },
+      {
+        "room_id": "is3_event_23_madmans_obsession",
+        "choice_id": "shout",
+        "granted_flags": [
+          "FLAG_KNIGHT_START"
+        ]
+      },
+      {
+        "room_id": "is3_event_25_gathering_storm",
+        "choice_id": "infiltrate",
+        "granted_flags": [
+          "FLAG_ISLA_PHASE1"
+        ]
+      },
+      {
+        "room_id": "is3_event_26_heart_of_caerula",
+        "choice_id": "garden",
+        "granted_flags": [
+          "FLAG_ISLA_LOCKED"
+        ]
+      }
+    ]
+  },
+  "reference_only_encounters": [
+    "인카운터_51(일반작전과긴급작전)",
+    "인카운터_52(캔낫과 할인)"
+  ],
+  "notes": [
+    "source_image_primary uses source/인카운터-분활/... relative paths.",
+    "output/is3_noncombat_events_v27.json is the primary handoff artifact.",
+    "build_noncombat_events_from_text.py now writes into the local output directory."
+  ]
+}

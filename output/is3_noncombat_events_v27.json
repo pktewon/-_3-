@@ -1,0 +1,4569 @@
+[
+  {
+    "room_id": "is3_event_01_inheritance",
+    "display_name": "천애 절벽",
+    "node_type": "EVENT",
+    "narrative_variants": [
+      {
+        "tone": "OUTSIDER",
+        "min_erosion": 0,
+        "max_erosion": 100,
+        "text": {
+          "environment": "해안가에서 말라붙은 시본 사체를 발견했다. 녀석은 죽고도 무언가를 꽉 쥔 채 놓지 않으려 한다.",
+          "psychology": "집착이 남긴 마지막 움켜쥠 앞에서, 손을 넣을지 지나칠지 판단해야 한다.",
+          "phenomenon": "무작위 소장품 1개 획득."
+        }
+      }
+    ],
+    "choices": [
+      {
+        "choice_id": "take_object",
+        "text": "시본이 잡고 있는 걸 가져간다",
+        "next_room_id": "__EXIT__",
+        "transition_text": "사체의 손아귀를 비틀어 열자 쓸 만한 소장품 하나가 드러난다.",
+        "add_tags": [
+          "GAIN_RANDOM_RELIC"
+        ]
+      }
+    ],
+    "spawn_conditions": {
+      "floors": [
+        1
+      ],
+      "zones": [
+        "zone_entrance"
+      ]
+    },
+    "source_ref": "1. 천애 절벽",
+    "source_subtitle": "계승",
+    "source_encounter_key": "인카운터_1",
+    "source_image_primary": "source/인카운터-분활/인카운터_1/Internet_20260312_082734_6.webp",
+    "source_image_refs": [
+      "source/인카운터-분활/인카운터_1/Internet_20260312_082734_6.webp",
+      "source/인카운터-분활/인카운터_1/Internet_20260312_082734_7.webp"
+    ]
+  },
+  {
+    "room_id": "is3_event_01_funeral_rite",
+    "display_name": "천애 절벽",
+    "node_type": "EVENT",
+    "narrative_variants": [
+      {
+        "tone": "OUTSIDER",
+        "min_erosion": 0,
+        "max_erosion": 100,
+        "text": {
+          "environment": "절벽 위 공동묘지에서는 관을 세워 비석으로 삼는 기이한 장례가 치러지고 있었다. 기억 속 수장 풍습과는 정반대의 의식이다.",
+          "psychology": "바다를 거부하는 의식은 익숙한 기억을 어긋나게 만든다.",
+          "phenomenon": "주사위 1, 오리지늄각뿔 4 획득."
+        }
+      }
+    ],
+    "choices": [
+      {
+        "choice_id": "pray",
+        "text": "걸음을 멈추고 기도한다",
+        "next_room_id": "__EXIT__",
+        "transition_text": "짧은 묵념 끝에 바람이 재를 걷고, 당신 손엔 작은 보답이 남는다.",
+        "dice_echo_change": 1,
+        "ingots_change": 4
+      }
+    ],
+    "spawn_conditions": {
+      "floors": [
+        2
+      ],
+      "zones": [
+        "zone_trench"
+      ]
+    },
+    "source_ref": "1. 천애 절벽",
+    "source_subtitle": "장례 의식",
+    "source_encounter_key": "인카운터_1",
+    "source_image_primary": "source/인카운터-분활/인카운터_1/Internet_20260312_082734_6.webp",
+    "source_image_refs": [
+      "source/인카운터-분활/인카운터_1/Internet_20260312_082734_6.webp",
+      "source/인카운터-분활/인카운터_1/Internet_20260312_082734_7.webp"
+    ]
+  },
+  {
+    "room_id": "is3_event_02_advance_party",
+    "display_name": "따뜻한 불길",
+    "node_type": "EVENT",
+    "narrative_variants": [
+      {
+        "tone": "OUTSIDER",
+        "min_erosion": 0,
+        "max_erosion": 100,
+        "text": {
+          "environment": "최초 구조 신호를 보냈던 로도스 소대를 찾아냈다. 서로 정보를 교환한 끝에 그들은 경험과 물자를 넘겨주었다.",
+          "psychology": "먼저 지나간 구조대의 기록은 다음 선택의 부담을 덜어준다.",
+          "phenomenon": "5성 이하 오퍼레이터 1명 랭크 상승."
+        }
+      }
+    ],
+    "choices": [
+      {
+        "choice_id": "exchange_info",
+        "text": "정보를 교환한다",
+        "next_room_id": "__EXIT__",
+        "transition_text": "소대는 임시 물자배급권과 경험을 건넸다.",
+        "add_tags": [
+          "GAIN_PROMOTION_TICKET"
+        ],
+        "operator_rank_up_count": 1,
+        "operator_rank_up_rule": "UP_TO_5_STAR_OPERATOR"
+      }
+    ],
+    "spawn_conditions": {
+      "floors": [
+        2
+      ],
+      "zones": [
+        "zone_trench"
+      ]
+    },
+    "source_ref": "2. 따뜻한 불길",
+    "source_subtitle": "선발대",
+    "source_encounter_key": "인카운터_2",
+    "source_image_primary": "source/인카운터-분활/인카운터_2/Internet_20260312_082734_10.webp",
+    "source_image_refs": [
+      "source/인카운터-분활/인카운터_2/Internet_20260312_082734_10.webp",
+      "source/인카운터-분활/인카운터_2/Internet_20260312_082734_8.webp"
+    ]
+  },
+  {
+    "room_id": "is3_event_02_camp",
+    "display_name": "따뜻한 불길",
+    "node_type": "EVENT",
+    "narrative_variants": [
+      {
+        "tone": "OUTSIDER",
+        "min_erosion": 0,
+        "max_erosion": 100,
+        "text": {
+          "environment": "한적한 모퉁이를 찾아낸 덕분에 부대는 충분한 정비 시간을 얻었다. 긴장이 풀린 몸은 곧 잠으로 기운다.",
+          "psychology": "위험에서 벗어난 틈은 가장 원초적인 회복욕을 자극한다.",
+          "phenomenon": "최대 목표 HP 2 획득."
+        }
+      }
+    ],
+    "choices": [
+      {
+        "choice_id": "sleep",
+        "text": "잠에 곯아떨어진다",
+        "next_room_id": "__EXIT__",
+        "transition_text": "짧지만 깊은 휴식이 체력을 한층 넉넉하게 만든다.",
+        "max_hp_change": 2
+      }
+    ],
+    "spawn_conditions": {
+      "floors": [
+        3
+      ],
+      "zones": [
+        "zone_colony"
+      ]
+    },
+    "source_ref": "2. 따뜻한 불길",
+    "source_subtitle": "야영",
+    "source_encounter_key": "인카운터_2",
+    "source_image_primary": "source/인카운터-분활/인카운터_2/Internet_20260312_082734_10.webp",
+    "source_image_refs": [
+      "source/인카운터-분활/인카운터_2/Internet_20260312_082734_10.webp",
+      "source/인카운터-분활/인카운터_2/Internet_20260312_082734_8.webp"
+    ]
+  },
+  {
+    "room_id": "is3_event_03_beach_singer",
+    "display_name": "부름",
+    "node_type": "EVENT",
+    "narrative_variants": [
+      {
+        "tone": "OUTSIDER",
+        "min_erosion": 0,
+        "max_erosion": 100,
+        "text": {
+          "environment": "외로운 시테러 하나가 암초 위에서 노래를 부르며 촉수로 악기를 휘두른다. 불협과 선율이 한꺼번에 퍼진다.",
+          "psychology": "거슬리는 소음과 감미로운 노래가 동시에 판단을 흐린다.",
+          "phenomenon": "검은색 댄스화 또는 하얀색 댄스화 획득."
+        }
+      }
+    ],
+    "choices": [
+      {
+        "choice_id": "listen",
+        "text": "노래를 감상한다",
+        "next_room_id": "__EXIT__",
+        "transition_text": "노래가 끝난 뒤, 흑백 한 쌍의 춤 신발 중 하나가 남는다.",
+        "required_ingots_min": 3,
+        "ingots_change": -3,
+        "add_tags": [
+          "GAIN_RELIC_BLACK_OR_WHITE_DANCE_SHOES"
+        ]
+      },
+      {
+        "choice_id": "leave",
+        "text": "뒤돌아 떠난다",
+        "next_room_id": "__EXIT__",
+        "transition_text": "귀를 막고 소리의 근원에서 멀어진다."
+      }
+    ],
+    "spawn_conditions": {
+      "floors": [
+        3,
+        4
+      ],
+      "zones": [
+        "zone_colony",
+        "zone_hotbed"
+      ]
+    },
+    "source_ref": "3. 부름",
+    "source_subtitle": "해변의 가수",
+    "source_encounter_key": "인카운터_3",
+    "source_image_primary": "source/인카운터-분활/인카운터_3/Internet_20260312_082734_11.webp",
+    "source_image_refs": [
+      "source/인카운터-분활/인카운터_3/Internet_20260312_082734_11.webp",
+      "source/인카운터-분활/인카운터_3/Internet_20260312_082734_12.webp",
+      "source/인카운터-분활/인카운터_3/Internet_20260312_082734_13.webp"
+    ]
+  },
+  {
+    "room_id": "is3_event_04_fire_sale",
+    "display_name": "버림",
+    "node_type": "EVENT",
+    "narrative_variants": [
+      {
+        "tone": "OUTSIDER",
+        "min_erosion": 0,
+        "max_erosion": 100,
+        "text": {
+          "environment": "에기르인은 해양생물의 움직임을 측정하는 기구를 비보라 소개하며, 이 보물을 팔아 육지에 정착하겠다고 말한다.",
+          "psychology": "기다림에 지친 망명자의 절박함은 거래를 더 불편하게 만든다.",
+          "phenomenon": "소장품 '바다의 맥박' 획득 가능."
+        }
+      }
+    ],
+    "choices": [
+      {
+        "choice_id": "buy_device",
+        "text": "기구를 구매한다",
+        "next_room_id": "__EXIT__",
+        "transition_text": "가진 오리지늄각뿔을 전부 건네고 비보를 손에 넣는다.",
+        "ingots_change": "ALL",
+        "add_tags": [
+          "GAIN_RELIC_SEA_PULSE"
+        ]
+      },
+      {
+        "choice_id": "test_device",
+        "text": "시험 삼아 써본다",
+        "next_room_id": "__EXIT__",
+        "transition_text": "피를 조금 흘리지만 장비는 확실히 값어치를 증명한다.",
+        "required_hp_min": 5,
+        "hp_change": -5,
+        "add_tags": [
+          "GAIN_RELIC_SEA_PULSE"
+        ]
+      },
+      {
+        "choice_id": "decline",
+        "text": "미덥지 못하다",
+        "next_room_id": "__EXIT__",
+        "transition_text": "낯선 타향살이의 약속을 믿지 않고 떠난다."
+      }
+    ],
+    "spawn_conditions": {
+      "floors": [
+        4,
+        5
+      ],
+      "zones": [
+        "zone_hotbed",
+        "zone_abyss"
+      ]
+    },
+    "source_ref": "4. 버림",
+    "source_subtitle": "급매물",
+    "source_encounter_key": "인카운터_4",
+    "source_image_primary": "source/인카운터-분활/인카운터_4/Internet_20260312_082734_14.webp",
+    "source_image_refs": [
+      "source/인카운터-분활/인카운터_4/Internet_20260312_082734_14.webp",
+      "source/인카운터-분활/인카운터_4/Internet_20260312_082734_15.webp",
+      "source/인카운터-분활/인카운터_4/Internet_20260312_082734_16.webp"
+    ]
+  },
+  {
+    "room_id": "is3_event_05_unknown_machine",
+    "display_name": "알 수 없는 기계",
+    "node_type": "EVENT",
+    "narrative_variants": [
+      {
+        "tone": "OUTSIDER",
+        "min_erosion": 0,
+        "max_erosion": 100,
+        "text": {
+          "environment": "망가진 연구 시설 깊숙한 곳, 유독 이 단말만은 아직 작동할 여지가 있어 보인다.",
+          "psychology": "쓸모를 알 수 없는 기계를 켜는 행위 자체가 도박이다.",
+          "phenomenon": "성장/번식/존속/이주 중 2~3개가 무작위 제시된다."
+        }
+      }
+    ],
+    "choices": [
+      {
+        "choice_id": "power_on",
+        "text": "에너지를 공급해 가동한다",
+        "next_room_id": "is3_event_05_unknown_machine_files",
+        "transition_text": "단말에 전원이 들어오고, 남은 에너지 안에 읽을 파일을 골라야 한다.",
+        "required_ingots_min": 4,
+        "ingots_change": -4
+      },
+      {
+        "choice_id": "leave",
+        "text": "아나, 됐어",
+        "next_room_id": "__EXIT__",
+        "transition_text": "더 큰 고장을 부를까 두려워 손을 뗀다."
+      }
+    ],
+    "spawn_conditions": {
+      "floors": [
+        3,
+        4
+      ],
+      "zones": [
+        "zone_colony",
+        "zone_hotbed"
+      ]
+    },
+    "source_ref": "5. 알 수 없는 기계",
+    "source_subtitle": "모르는 게 약",
+    "source_encounter_key": "인카운터_5",
+    "source_image_primary": "source/인카운터-분활/인카운터_5/Internet_20260312_082734_17.webp",
+    "source_image_refs": [
+      "source/인카운터-분활/인카운터_5/Internet_20260312_082734_17.webp",
+      "source/인카운터-분활/인카운터_5/Internet_20260312_082734_18.webp",
+      "source/인카운터-분활/인카운터_5/Internet_20260312_082734_19.webp",
+      "source/인카운터-분활/인카운터_5/Internet_20260312_082734_20.webp",
+      "source/인카운터-분활/인카운터_5/Internet_20260312_082734_21.webp",
+      "source/인카운터-분활/인카운터_5/Internet_20260312_082734_22.webp",
+      "source/인카운터-분활/인카운터_5/Internet_20260312_082734_24.webp",
+      "source/인카운터-분활/인카운터_5/Internet_20260312_082734_25.webp",
+      "source/인카운터-분활/인카운터_5/Internet_20260312_082734_26.webp",
+      "source/인카운터-분활/인카운터_5/Internet_20260312_082734_27.webp"
+    ]
+  },
+  {
+    "room_id": "is3_event_05_unknown_machine_files",
+    "display_name": "알 수 없는 기계",
+    "node_type": "EVENT",
+    "narrative_variants": [
+      {
+        "tone": "OUTSIDER",
+        "min_erosion": 0,
+        "max_erosion": 100,
+        "text": {
+          "environment": "단말은 얼마 버티지 못한다. 남은 에너지 안에 필요한 프로젝트 파일을 읽어야 한다.",
+          "psychology": "기록물은 연구자의 윤리보다 목적을 더 선명하게 드러낸다.",
+          "phenomenon": "해당 파일 보상만 획득하고 종료된다."
+        }
+      }
+    ],
+    "choices": [
+      {
+        "choice_id": "growth",
+        "text": "'성장' 파일 열람",
+        "next_room_id": "__EXIT__",
+        "transition_text": "그림책 한 권만 남지만, 적어도 불빛은 밝아진다.",
+        "lantern_change": 5
+      },
+      {
+        "choice_id": "reproduction",
+        "text": "'번식' 파일 열람",
+        "next_room_id": "__EXIT__",
+        "transition_text": "외골격 무장 형태가 설계 자료와 함께 실물로 출력된다.",
+        "add_tags": [
+          "GAIN_RELIC_CHITINOUS_KNIFE"
+        ]
+      },
+      {
+        "choice_id": "survival",
+        "text": "'존속' 파일 열람",
+        "next_room_id": "__EXIT__",
+        "transition_text": "분배와 존속을 위한 반지가 출력된다.",
+        "add_tags": [
+          "GAIN_RELIC_KINGS_GUARD_RING"
+        ],
+        "shield_change": 2,
+        "hp_to_shield_conversion": true
+      },
+      {
+        "choice_id": "migration",
+        "text": "'이주' 파일 열람",
+        "next_room_id": "__EXIT__",
+        "transition_text": "이상한 백합이 실험실 깊은 곳에서 모습을 드러낸다.",
+        "add_tags": [
+          "GAIN_RELIC_PRIMORDIAL_LILY"
+        ]
+      }
+    ],
+    "spawn_conditions": {
+      "floors": [
+        3,
+        4
+      ],
+      "zones": [
+        "zone_colony",
+        "zone_hotbed"
+      ]
+    },
+    "source_ref": "5. 알 수 없는 기계",
+    "source_subtitle": "모르는 게 약",
+    "choice_pool_rule": "show_2_or_3_of_4",
+    "source_encounter_key": "인카운터_5",
+    "source_image_primary": "source/인카운터-분활/인카운터_5/Internet_20260312_082734_17.webp",
+    "source_image_refs": [
+      "source/인카운터-분활/인카운터_5/Internet_20260312_082734_17.webp",
+      "source/인카운터-분활/인카운터_5/Internet_20260312_082734_18.webp",
+      "source/인카운터-분활/인카운터_5/Internet_20260312_082734_19.webp",
+      "source/인카운터-분활/인카운터_5/Internet_20260312_082734_20.webp",
+      "source/인카운터-분활/인카운터_5/Internet_20260312_082734_21.webp",
+      "source/인카운터-분활/인카운터_5/Internet_20260312_082734_22.webp",
+      "source/인카운터-분활/인카운터_5/Internet_20260312_082734_24.webp",
+      "source/인카운터-분활/인카운터_5/Internet_20260312_082734_25.webp",
+      "source/인카운터-분활/인카운터_5/Internet_20260312_082734_26.webp",
+      "source/인카운터-분활/인카운터_5/Internet_20260312_082734_27.webp"
+    ]
+  },
+  {
+    "room_id": "is3_event_06_small_flame",
+    "display_name": "의지의 연속",
+    "node_type": "EVENT",
+    "narrative_variants": [
+      {
+        "tone": "OUTSIDER",
+        "min_erosion": 0,
+        "max_erosion": 100,
+        "text": {
+          "environment": "침식분진이 도시를 덮은 와중에도 분진 속 어딘가에서 반짝이는 물건이 눈에 띈다.",
+          "psychology": "빛을 건질지, 눈앞의 생존 자원을 챙길지 둘 중 하나만 고를 수 있다.",
+          "phenomenon": "소장품 '다리오의 등불' 획득 가능."
+        }
+      }
+    ],
+    "choices": [
+      {
+        "choice_id": "take_lamp",
+        "text": "위험을 무릅쓰고 가져온다",
+        "next_room_id": "__EXIT__",
+        "transition_text": "간신히 건져 올린 등불은 아직도 신념의 온도를 품고 있다.",
+        "required_hp_min": 3,
+        "hp_change": -3,
+        "add_tags": [
+          "GAIN_RELIC_DARIOS_LANTERN",
+          "HAS_RELIC_DARIOS_LANTERN"
+        ]
+      },
+      {
+        "choice_id": "take_supplies",
+        "text": "안전한 곳의 물자를 챙긴다",
+        "next_room_id": "__EXIT__",
+        "transition_text": "반짝임은 포기하지만 대신 당장 쓸 물자를 챙긴다.",
+        "ingots_change": 5
+      }
+    ],
+    "spawn_conditions": {
+      "floors": [
+        4
+      ],
+      "zones": [
+        "zone_hotbed"
+      ]
+    },
+    "source_ref": "6. 의지의 연속",
+    "source_subtitle": "작은 불꽃",
+    "source_encounter_key": "인카운터_6",
+    "source_image_primary": "source/인카운터-분활/인카운터_6/Internet_20260312_082734_29.webp",
+    "source_image_refs": [
+      "source/인카운터-분활/인카운터_6/Internet_20260312_082734_29.webp",
+      "source/인카운터-분활/인카운터_6/Internet_20260312_082734_30.webp"
+    ]
+  },
+  {
+    "room_id": "is3_event_07_fading_light",
+    "display_name": "영광의 전야",
+    "node_type": "EVENT",
+    "narrative_variants": [
+      {
+        "tone": "OUTSIDER",
+        "min_erosion": 0,
+        "max_erosion": 100,
+        "text": {
+          "environment": "등불을 잃은 재판관 하나가 암초 위에서 검으로 몸을 지탱한 채 가쁘게 숨 쉬고 있다.",
+          "psychology": "자신의 등불을 잃은 자 앞에서, 남의 신념을 들이밀 수 있을지 시험받는다.",
+          "phenomenon": "다리오의 등불 보유 시 등불 40 획득."
+        }
+      }
+    ],
+    "choices": [
+      {
+        "choice_id": "approach_quietly",
+        "text": "몰래 접근한다",
+        "next_room_id": "__EXIT__",
+        "transition_text": "상처 입은 재판관 곁에 남은 등불을 챙긴다.",
+        "required_tags": [
+          "HAS_RELIC_DARIOS_LANTERN"
+        ],
+        "required_hp_min": 2,
+        "hp_change": -2,
+        "lantern_change": 40
+      },
+      {
+        "choice_id": "speak",
+        "text": "말을 건넨다",
+        "next_room_id": "__EXIT__",
+        "transition_text": "그의 마지막 의지를 마주한 뒤, 오히려 희망이 남는다.",
+        "hope_change": 2
+      }
+    ],
+    "spawn_conditions": {
+      "floors": [
+        5
+      ],
+      "zones": [
+        "zone_abyss"
+      ],
+      "required_tags": [
+        "HAS_RELIC_DARIOS_LANTERN"
+      ]
+    },
+    "source_ref": "7. 영광의 전야",
+    "source_subtitle": "미약하게 남은 빛",
+    "source_encounter_key": "인카운터_7",
+    "source_image_primary": "source/인카운터-분활/인카운터_7/Internet_20260312_082734_31.webp",
+    "source_image_refs": [
+      "source/인카운터-분활/인카운터_7/Internet_20260312_082734_31.webp"
+    ]
+  },
+  {
+    "room_id": "is3_event_08_reunion",
+    "display_name": "문명의 끝자락",
+    "node_type": "EVENT",
+    "narrative_variants": [
+      {
+        "tone": "OUTSIDER",
+        "min_erosion": 0,
+        "max_erosion": 100,
+        "text": {
+          "environment": "폭풍을 피하다 들어간 동굴 안에서 반인 반시테러의 불완전한 변종이 선교사 제복 조각을 품은 채 죽어가고 있다.",
+          "psychology": "죽어가는 존재가 인간인지 시테러인지조차 분간되지 않는다.",
+          "phenomenon": "목표 HP 소모형 구조/관찰 이벤트."
+        }
+      }
+    ],
+    "choices": [
+      {
+        "choice_id": "inspect",
+        "text": "상태를 살펴본다",
+        "next_room_id": "__EXIT__",
+        "transition_text": "잔존 상태를 확인하는 대가로 약간의 자원을 건진다.",
+        "required_hp_min": 3,
+        "hp_change": -3,
+        "ingots_change": 8
+      },
+      {
+        "choice_id": "save",
+        "text": "구해준다",
+        "next_room_id": "__EXIT__",
+        "transition_text": "대가를 치르지만 그 결단은 더 큰 여유를 남긴다.",
+        "required_hp_min": 6,
+        "hp_change": -6,
+        "max_hp_change": 4
+      },
+      {
+        "choice_id": "leave",
+        "text": "조용히 떠난다",
+        "next_room_id": "__EXIT__",
+        "transition_text": "함정일 수 있다는 의심을 버리지 못하고 동굴을 빠져나온다."
+      }
+    ],
+    "spawn_conditions": {
+      "floors": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "note": "우연한 만남 공통 풀"
+    },
+    "source_ref": "8. 문명의 끝자락",
+    "source_subtitle": "상봉",
+    "source_encounter_key": "인카운터_8",
+    "source_image_primary": "source/인카운터-분활/인카운터_8/Internet_20260312_082734_32.webp",
+    "source_image_refs": [
+      "source/인카운터-분활/인카운터_8/Internet_20260312_082734_32.webp"
+    ]
+  },
+  {
+    "room_id": "is3_event_09_dream_meeting",
+    "display_name": "동질감",
+    "node_type": "EVENT",
+    "narrative_variants": [
+      {
+        "tone": "OUTSIDER",
+        "min_erosion": 0,
+        "max_erosion": 100,
+        "text": {
+          "environment": "꿈 같은 안개가 침몰한 선실로 당신을 끌고 간다. 그 안엔 동족 같은 존재들이 무리 지어 대화하고 있다.",
+          "psychology": "관찰과 공감은 점점 같은 행위처럼 느껴지기 시작한다.",
+          "phenomenon": "9개 선택지 중 3개가 무작위 등장하며, 선택한 효과는 한 번 더 반복할 수 있다."
+        }
+      }
+    ],
+    "choices": [
+      {
+        "choice_id": "shield",
+        "text": "대화에 동참하려 시도한다",
+        "next_room_id": "is3_event_09_dream_meeting_repeat",
+        "transition_text": "말투를 흉내 내며 조금 더 깊숙이 스며든다.",
+        "required_hp_min": 3,
+        "hp_change": -3,
+        "shield_change": 3
+      },
+      {
+        "choice_id": "dice",
+        "text": "형체에 대해 결론 내린다",
+        "next_room_id": "is3_event_09_dream_meeting_repeat",
+        "transition_text": "관찰을 정리한 대가로 주사위를 얻는다.",
+        "required_hp_min": 3,
+        "hp_change": -3,
+        "dice_echo_change": 1
+      },
+      {
+        "choice_id": "hope",
+        "text": "가까이 다가간다",
+        "next_room_id": "is3_event_09_dream_meeting_repeat",
+        "transition_text": "낯선 공감이 두려움보다 먼저 밀려온다.",
+        "required_hp_min": 3,
+        "hp_change": -3,
+        "hope_change": 2
+      },
+      {
+        "choice_id": "key",
+        "text": "대화 패턴을 정리한다",
+        "next_room_id": "is3_event_09_dream_meeting_repeat",
+        "transition_text": "의사소통 구조를 분석한 대가로 열쇠를 얻는다.",
+        "required_ingots_min": 10,
+        "ingots_change": -10,
+        "keys_change": 1
+      },
+      {
+        "choice_id": "hope_four",
+        "text": "발성 방식을 확인한다",
+        "next_room_id": "is3_event_09_dream_meeting_repeat",
+        "transition_text": "발성 규칙을 흉내 낸 끝에 더 큰 희망을 건진다.",
+        "required_ingots_min": 10,
+        "ingots_change": -10,
+        "hope_change": 4
+      },
+      {
+        "choice_id": "max_hp_four",
+        "text": "선실의 구조를 기억한다",
+        "next_room_id": "is3_event_09_dream_meeting_repeat",
+        "transition_text": "공간 감각이 굳어지며 더 큰 여유를 남긴다.",
+        "required_ingots_min": 10,
+        "ingots_change": -10,
+        "max_hp_change": 4
+      },
+      {
+        "choice_id": "shield_four",
+        "text": "들은 정보를 몸에 새긴다",
+        "next_room_id": "is3_event_09_dream_meeting_repeat",
+        "transition_text": "기록은 남지만 희망은 깎여 나간다.",
+        "required_hope_min": 4,
+        "hope_change": -4,
+        "max_hope_change": -4,
+        "shield_change": 4
+      },
+      {
+        "choice_id": "dice_two",
+        "text": "관계를 추론한다",
+        "next_room_id": "is3_event_09_dream_meeting_repeat",
+        "transition_text": "질서가 보이는 대신 희망의 상한도 함께 깎여 나간다.",
+        "required_hope_min": 4,
+        "hope_change": -4,
+        "max_hope_change": -4,
+        "dice_echo_change": 2
+      },
+      {
+        "choice_id": "max_hp_three",
+        "text": "들은 정보를 재차 기록한다",
+        "next_room_id": "is3_event_09_dream_meeting_repeat",
+        "transition_text": "희망과 최대 희망을 깎아 더 큰 육체적 여유로 바꾼다.",
+        "required_hope_min": 4,
+        "hope_change": -4,
+        "max_hope_change": -4,
+        "max_hp_change": 3
+      },
+      {
+        "choice_id": "wake",
+        "text": "바로 깨어난다",
+        "next_room_id": "__EXIT__",
+        "transition_text": "꿈은 현실이 아니라는 말로 스스로를 끌어올린다."
+      }
+    ],
+    "spawn_conditions": {
+      "floors": [
+        4,
+        5
+      ],
+      "zones": [
+        "zone_hotbed",
+        "zone_abyss"
+      ]
+    },
+    "source_ref": "9. 동질감",
+    "source_subtitle": "꿈속의 만남",
+    "choice_pool_rule": "show_3_of_9_then_allow_repeat_selected_once",
+    "source_encounter_key": "인카운터_9",
+    "source_image_primary": "source/인카운터-분활/인카운터_9/Internet_20260312_082734_33.webp",
+    "source_image_refs": [
+      "source/인카운터-분활/인카운터_9/Internet_20260312_082734_33.webp",
+      "source/인카운터-분활/인카운터_9/Internet_20260312_082734_34.webp",
+      "source/인카운터-분활/인카운터_9/Internet_20260312_082734_35.webp"
+    ]
+  },
+  {
+    "room_id": "is3_event_09_dream_meeting_repeat",
+    "display_name": "동질감",
+    "node_type": "EVENT",
+    "narrative_variants": [
+      {
+        "tone": "OUTSIDER",
+        "min_erosion": 0,
+        "max_erosion": 100,
+        "text": {
+          "environment": "안개 속에서 얻은 감각이 아직 사라지지 않았다. 지금이라면 방금 고른 방식으로 한 번 더 접근할 수 있다.",
+          "psychology": "같은 꿈에 두 번 손대면 현실감이 더 빨리 사라진다.",
+          "phenomenon": "직전 선택 효과 재적용 전용 후속 노드."
+        }
+      }
+    ],
+    "choices": [
+      {
+        "choice_id": "repeat_last",
+        "text": "방금 선택한 방식으로 한 번 더 시도한다",
+        "next_room_id": "__EXIT__",
+        "transition_text": "직전에 선택한 거래나 관찰 효과를 동일하게 한 번 더 적용한다.",
+        "repeat_last_selected_choice": true
+      },
+      {
+        "choice_id": "leave",
+        "text": "떠난다",
+        "next_room_id": "__EXIT__",
+        "transition_text": "이 정도면 충분하다고 판단하고 안개 밖으로 물러난다."
+      }
+    ],
+    "spawn_conditions": {
+      "floors": [
+        4,
+        5
+      ],
+      "zones": [
+        "zone_hotbed",
+        "zone_abyss"
+      ]
+    },
+    "source_ref": "9. 동질감",
+    "source_subtitle": "꿈속의 만남",
+    "source_encounter_key": "인카운터_9",
+    "source_image_primary": "source/인카운터-분활/인카운터_9/Internet_20260312_082734_33.webp",
+    "source_image_refs": [
+      "source/인카운터-분활/인카운터_9/Internet_20260312_082734_33.webp",
+      "source/인카운터-분활/인카운터_9/Internet_20260312_082734_34.webp",
+      "source/인카운터-분활/인카운터_9/Internet_20260312_082734_35.webp"
+    ]
+  },
+  {
+    "room_id": "is3_event_10_dust_spread",
+    "display_name": "분해 또는 복구",
+    "node_type": "EVENT",
+    "narrative_variants": [
+      {
+        "tone": "OUTSIDER",
+        "min_erosion": 0,
+        "max_erosion": 100,
+        "text": {
+          "environment": "검게 타오르는 경계에서 무언가가 날아오르려는 순간, 한 남자가 당신을 끌어당기며 방호복을 내민다.",
+          "psychology": "살고 싶다면 질문보다 반응이 먼저여야 한다.",
+          "phenomenon": "실드 3 획득."
+        }
+      }
+    ],
+    "choices": [
+      {
+        "choice_id": "wear_suit",
+        "text": "서둘러 방호복을 입는다",
+        "next_room_id": "__EXIT__",
+        "transition_text": "분진이 스며들기 전에 몸을 감싸며 실드를 확보한다.",
+        "shield_change": 3
+      }
+    ],
+    "spawn_conditions": {
+      "floors": [
+        1
+      ],
+      "zones": [
+        "zone_entrance"
+      ]
+    },
+    "source_ref": "10. 분해 또는 복구",
+    "source_subtitle": "침식분진 확산",
+    "source_encounter_key": "인카운터_10",
+    "source_image_primary": "source/인카운터-분활/인카운터_10/Internet_20260312_082734_36.webp",
+    "source_image_refs": [
+      "source/인카운터-분활/인카운터_10/Internet_20260312_082734_36.webp"
+    ]
+  },
+  {
+    "room_id": "is3_event_41_lonely_old_man",
+    "display_name": "사명",
+    "node_type": "EVENT",
+    "narrative_variants": [
+      {
+        "tone": "OUTSIDER",
+        "min_erosion": 0,
+        "max_erosion": 100,
+        "text": {
+          "environment": "성모라 불리는 늙은 이베리아인이 당신을 세워 두고 정체와 목적을 집요하게 묻는다. 대답이 충분하면 그의 말투도 누그러진다.",
+          "psychology": "바다 끝을 보겠다는 노인의 말은 심문 같다가도 유언처럼 들린다.",
+          "phenomenon": "등불 50 기준으로 후속 보상이 갈린다."
+        }
+      }
+    ],
+    "choices": [
+      {
+        "choice_id": "talk_bright",
+        "text": "이야기를 나눈다",
+        "next_room_id": "is3_event_41_lonely_old_man_bright",
+        "transition_text": "등불이 50 이상이면 그는 당신을 더 신뢰하고 별도 도움을 제안한다.",
+        "required_lantern_min": 50
+      },
+      {
+        "choice_id": "talk_dark",
+        "text": "이야기를 나눈다",
+        "next_room_id": "is3_event_41_lonely_old_man_dark",
+        "transition_text": "등불이 50 미만이면 그는 자신의 등불을 건네려 한다.",
+        "required_lantern_max": 49
+      },
+      {
+        "choice_id": "leave",
+        "text": "떠난다",
+        "next_room_id": "__EXIT__",
+        "transition_text": "그의 시선을 더 오래 견디지 못하고 자리를 비운다."
+      }
+    ],
+    "spawn_conditions": {
+      "floors": [
+        4,
+        5
+      ]
+    },
+    "source_ref": "41. 사명",
+    "source_subtitle": "고독한 노인",
+    "source_encounter_key": "인카운터_41",
+    "source_image_primary": "source/인카운터-분활/인카운터_41/Internet_20260312_082734_331.webp",
+    "source_image_refs": [
+      "source/인카운터-분활/인카운터_41/Internet_20260312_082734_331.webp",
+      "source/인카운터-분활/인카운터_41/Internet_20260312_082734_332.webp",
+      "source/인카운터-분활/인카운터_41/Internet_20260312_082734_333.webp",
+      "source/인카운터-분활/인카운터_41/Internet_20260312_082734_334.webp",
+      "source/인카운터-분활/인카운터_41/Internet_20260312_082734_335.webp"
+    ]
+  },
+  {
+    "room_id": "is3_event_41_lonely_old_man_bright",
+    "display_name": "사명",
+    "node_type": "EVENT",
+    "narrative_variants": [
+      {
+        "tone": "OUTSIDER",
+        "min_erosion": 0,
+        "max_erosion": 100,
+        "text": {
+          "environment": "대답을 충분히 들은 노인은 당신을 의심보다 사명 쪽에 가까운 사람으로 평가한다.",
+          "psychology": "그는 전부를 주진 않지만, 필요한 만큼은 정확히 골라 준다.",
+          "phenomenon": "정예화 가능한 오퍼레이터 유무에 따라 실제 발생 보상이 달라질 수 있다."
+        }
+      }
+    ],
+    "choices": [
+      {
+        "choice_id": "accept_map",
+        "text": "당부를 새겨듣는다",
+        "next_room_id": "__EXIT__",
+        "transition_text": "현지 지도와 함께 고급 인사배치서한급 도움을 받는다.",
+        "add_tags": [
+          "GAIN_ADVANCED_RECRUITMENT_LETTER"
+        ]
+      },
+      {
+        "choice_id": "accept_supplies",
+        "text": "도움을 받는다",
+        "next_room_id": "__EXIT__",
+        "transition_text": "시종이 건넨 옷과 물자 덕분에 오리지늄각뿔 5, 최대 목표 HP 2, 실드 2를 얻는다.",
+        "ingots_change": 5,
+        "max_hp_change": 2,
+        "shield_change": 2
+      }
+    ],
+    "spawn_conditions": {
+      "floors": [
+        4,
+        5
+      ],
+      "note": "등불 50 이상"
+    },
+    "source_ref": "41. 사명",
+    "source_subtitle": "고독한 노인",
+    "source_encounter_key": "인카운터_41",
+    "source_image_primary": "source/인카운터-분활/인카운터_41/Internet_20260312_082734_331.webp",
+    "source_image_refs": [
+      "source/인카운터-분활/인카운터_41/Internet_20260312_082734_331.webp",
+      "source/인카운터-분활/인카운터_41/Internet_20260312_082734_332.webp",
+      "source/인카운터-분활/인카운터_41/Internet_20260312_082734_333.webp",
+      "source/인카운터-분활/인카운터_41/Internet_20260312_082734_334.webp",
+      "source/인카운터-분활/인카운터_41/Internet_20260312_082734_335.webp"
+    ]
+  },
+  {
+    "room_id": "is3_event_41_lonely_old_man_dark",
+    "display_name": "사명",
+    "node_type": "EVENT",
+    "narrative_variants": [
+      {
+        "tone": "OUTSIDER",
+        "min_erosion": 0,
+        "max_erosion": 100,
+        "text": {
+          "environment": "당신의 조명기구 상태를 본 노인은 잠시 망설이다 자신의 등불을 건넨다.",
+          "psychology": "등불 하나는 신뢰보다 작지만, 밤을 넘기기엔 충분하다.",
+          "phenomenon": "등불 15 획득."
+        }
+      }
+    ],
+    "choices": [
+      {
+        "choice_id": "take_lantern",
+        "text": "선물을 받는다",
+        "next_room_id": "__EXIT__",
+        "transition_text": "고인의 유품이었던 등불이 이제 당신 손에 남는다.",
+        "lantern_change": 15
+      }
+    ],
+    "spawn_conditions": {
+      "floors": [
+        4,
+        5
+      ],
+      "note": "등불 50 미만"
+    },
+    "source_ref": "41. 사명",
+    "source_subtitle": "고독한 노인",
+    "source_encounter_key": "인카운터_41",
+    "source_image_primary": "source/인카운터-분활/인카운터_41/Internet_20260312_082734_331.webp",
+    "source_image_refs": [
+      "source/인카운터-분활/인카운터_41/Internet_20260312_082734_331.webp",
+      "source/인카운터-분활/인카운터_41/Internet_20260312_082734_332.webp",
+      "source/인카운터-분활/인카운터_41/Internet_20260312_082734_333.webp",
+      "source/인카운터-분활/인카운터_41/Internet_20260312_082734_334.webp",
+      "source/인카운터-분활/인카운터_41/Internet_20260312_082734_335.webp"
+    ]
+  },
+  {
+    "room_id": "is3_event_42_pilgrimage_stage1",
+    "display_name": "새벽녘의 빛",
+    "node_type": "EVENT",
+    "narrative_variants": [
+      {
+        "tone": "OUTSIDER",
+        "min_erosion": 0,
+        "max_erosion": 100,
+        "text": {
+          "environment": "재판소의 고행은 이미 육체노동과 결합한 의식이 되었다. 첫 시련은 음식 자루를 나르는 일이다.",
+          "psychology": "포상은 적지만 첫걸음이라 외면하기도 쉽지 않다.",
+          "phenomenon": "1단계."
+        }
+      }
+    ],
+    "choices": [
+      {
+        "choice_id": "carry_food",
+        "text": "음식물부터 나른다",
+        "next_room_id": "is3_event_42_pilgrimage_stage2",
+        "transition_text": "목표 HP 2를 내고 희망 1을 얻으며 다음 고행으로 넘어간다.",
+        "required_hp_min": 2,
+        "hp_change": -2,
+        "hope_change": 1
+      },
+      {
+        "choice_id": "leave",
+        "text": "이만 떠난다",
+        "next_room_id": "__EXIT__",
+        "transition_text": "정말 이 시련을 통과할 사람은 없다고 판단한다."
+      }
+    ],
+    "spawn_conditions": {
+      "floors": [
+        4,
+        5
+      ]
+    },
+    "source_ref": "42. 새벽녘의 빛",
+    "source_subtitle": "고행길",
+    "source_encounter_key": "인카운터_42",
+    "source_image_primary": "source/인카운터-분활/인카운터_42/Internet_20260312_082734_336.webp",
+    "source_image_refs": [
+      "source/인카운터-분활/인카운터_42/Internet_20260312_082734_336.webp",
+      "source/인카운터-분활/인카운터_42/Internet_20260312_082734_337.webp",
+      "source/인카운터-분활/인카운터_42/Internet_20260312_082734_338.webp",
+      "source/인카운터-분활/인카운터_42/Internet_20260312_082734_339.webp"
+    ]
+  },
+  {
+    "room_id": "is3_event_42_pilgrimage_stage2",
+    "display_name": "새벽녘의 빛",
+    "node_type": "EVENT",
+    "narrative_variants": [
+      {
+        "tone": "OUTSIDER",
+        "min_erosion": 0,
+        "max_erosion": 100,
+        "text": {
+          "environment": "식량을 나르다 보니 마음속에서 이상한 행복감이 올라온다. 다음은 밭일이다.",
+          "psychology": "고행은 피로를 넘어 점점 쾌감에 가까운 감각을 남긴다.",
+          "phenomenon": "2단계."
+        }
+      }
+    ],
+    "choices": [
+      {
+        "choice_id": "work_field",
+        "text": "밭에서 일한다",
+        "next_room_id": "is3_event_42_pilgrimage_stage3",
+        "transition_text": "목표 HP 2를 더 쓰고 최대 목표 HP 1을 얻는다.",
+        "required_hp_min": 2,
+        "hp_change": -2,
+        "max_hp_change": 1
+      },
+      {
+        "choice_id": "leave",
+        "text": "서둘러 떠난다",
+        "next_room_id": "__EXIT__",
+        "transition_text": "행복감이 더 깊어지기 전에 고행에서 발을 뺀다."
+      }
+    ],
+    "spawn_conditions": {
+      "floors": [
+        4,
+        5
+      ]
+    },
+    "source_ref": "42. 새벽녘의 빛",
+    "source_subtitle": "고행길",
+    "source_encounter_key": "인카운터_42",
+    "source_image_primary": "source/인카운터-분활/인카운터_42/Internet_20260312_082734_336.webp",
+    "source_image_refs": [
+      "source/인카운터-분활/인카운터_42/Internet_20260312_082734_336.webp",
+      "source/인카운터-분활/인카운터_42/Internet_20260312_082734_337.webp",
+      "source/인카운터-분활/인카운터_42/Internet_20260312_082734_338.webp",
+      "source/인카운터-분활/인카운터_42/Internet_20260312_082734_339.webp"
+    ]
+  },
+  {
+    "room_id": "is3_event_42_pilgrimage_stage3",
+    "display_name": "새벽녘의 빛",
+    "node_type": "EVENT",
+    "narrative_variants": [
+      {
+        "tone": "OUTSIDER",
+        "min_erosion": 0,
+        "max_erosion": 100,
+        "text": {
+          "environment": "농사일 뒤에는 거대한 시계탑을 다시 돌리는 작업이 남아 있다.",
+          "psychology": "기계에 다시 맥박을 불어넣는 일은 노동이자 의식이 된다.",
+          "phenomenon": "3단계."
+        }
+      }
+    ],
+    "choices": [
+      {
+        "choice_id": "start_clocktower",
+        "text": "시계탑을 가동한다",
+        "next_room_id": "is3_event_42_pilgrimage_stage4",
+        "transition_text": "목표 HP 2를 내고 열쇠 1을 얻는다.",
+        "required_hp_min": 2,
+        "hp_change": -2,
+        "keys_change": 1
+      },
+      {
+        "choice_id": "leave",
+        "text": "서둘러 떠난다",
+        "next_room_id": "__EXIT__",
+        "transition_text": "충분히 강해졌다고 느낀 순간 그만둔다."
+      }
+    ],
+    "spawn_conditions": {
+      "floors": [
+        4,
+        5
+      ]
+    },
+    "source_ref": "42. 새벽녘의 빛",
+    "source_subtitle": "고행길",
+    "source_encounter_key": "인카운터_42",
+    "source_image_primary": "source/인카운터-분활/인카운터_42/Internet_20260312_082734_336.webp",
+    "source_image_refs": [
+      "source/인카운터-분활/인카운터_42/Internet_20260312_082734_336.webp",
+      "source/인카운터-분활/인카운터_42/Internet_20260312_082734_337.webp",
+      "source/인카운터-분활/인카운터_42/Internet_20260312_082734_338.webp",
+      "source/인카운터-분활/인카운터_42/Internet_20260312_082734_339.webp"
+    ]
+  },
+  {
+    "room_id": "is3_event_42_pilgrimage_stage4",
+    "display_name": "새벽녘의 빛",
+    "node_type": "EVENT",
+    "narrative_variants": [
+      {
+        "tone": "OUTSIDER",
+        "min_erosion": 0,
+        "max_erosion": 100,
+        "text": {
+          "environment": "마지막은 석재와 연료를 나르며 거대한 시계추를 움직이는 일이다.",
+          "psychology": "끝까지 밀어붙여야 비로소 고행이 보상으로 변한다.",
+          "phenomenon": "4단계 최종 보상."
+        }
+      }
+    ],
+    "choices": [
+      {
+        "choice_id": "carry_stone",
+        "text": "석재와 연료를 나른다",
+        "next_room_id": "__EXIT__",
+        "transition_text": "목표 HP 2를 내고 랜덤 소장품 1개를 얻는다.",
+        "required_hp_min": 2,
+        "hp_change": -2,
+        "add_tags": [
+          "GAIN_RANDOM_RELIC"
+        ]
+      },
+      {
+        "choice_id": "leave",
+        "text": "서둘러 떠난다",
+        "next_room_id": "__EXIT__",
+        "transition_text": "열쇠 하나면 충분하다고 보고 마지막 품삯은 포기한다."
+      }
+    ],
+    "spawn_conditions": {
+      "floors": [
+        4,
+        5
+      ]
+    },
+    "source_ref": "42. 새벽녘의 빛",
+    "source_subtitle": "고행길",
+    "source_encounter_key": "인카운터_42",
+    "source_image_primary": "source/인카운터-분활/인카운터_42/Internet_20260312_082734_336.webp",
+    "source_image_refs": [
+      "source/인카운터-분활/인카운터_42/Internet_20260312_082734_336.webp",
+      "source/인카운터-분활/인카운터_42/Internet_20260312_082734_337.webp",
+      "source/인카운터-분활/인카운터_42/Internet_20260312_082734_338.webp",
+      "source/인카운터-분활/인카운터_42/Internet_20260312_082734_339.webp"
+    ]
+  },
+  {
+    "room_id": "is3_event_43_sea_legacy",
+    "display_name": "보물",
+    "node_type": "EVENT",
+    "narrative_variants": [
+      {
+        "tone": "OUTSIDER",
+        "min_erosion": 0,
+        "max_erosion": 100,
+        "text": {
+          "environment": "해적들의 재력이 한 나라에 버금갔다는 소문은 고요함과 함께 묻혔다. 지금 당신 앞엔 그 보물이 산처럼 쌓여 있다.",
+          "psychology": "보물은 충분히 많지만, 너무 많기 때문에 오히려 더 수상하다.",
+          "phenomenon": "저주 소장품은 풍운제회 노드가 있으면 교환 이득 가능."
+        }
+      }
+    ],
+    "choices": [
+      {
+        "choice_id": "take_all",
+        "text": "일단 챙긴다",
+        "next_room_id": "__EXIT__",
+        "transition_text": "랜덤 소장품 1개와 저주받은 랜덤 소장품 1개를 함께 얻는다.",
+        "add_tags": [
+          "GAIN_RANDOM_RELIC",
+          "GAIN_RANDOM_RELIC_CURSED"
+        ]
+      },
+      {
+        "choice_id": "play_safe",
+        "text": "안전이 제일이다",
+        "next_room_id": "__EXIT__",
+        "transition_text": "탐욕을 줄인 대신 랜덤 소장품 1개만 챙긴다.",
+        "add_tags": [
+          "GAIN_RANDOM_RELIC"
+        ]
+      }
+    ],
+    "spawn_conditions": {
+      "floors": [
+        2
+      ],
+      "zones": [
+        "zone_trench"
+      ]
+    },
+    "source_ref": "43. 보물",
+    "source_subtitle": "바다의 유산",
+    "source_encounter_key": "인카운터_43",
+    "source_image_primary": "source/인카운터-분활/인카운터_43/Internet_20260312_082734_340.webp",
+    "source_image_refs": [
+      "source/인카운터-분활/인카운터_43/Internet_20260312_082734_340.webp"
+    ]
+  },
+  {
+    "room_id": "is3_event_44_emergency_dispatch",
+    "display_name": "인원배치",
+    "node_type": "EVENT",
+    "narrative_variants": [
+      {
+        "tone": "OUTSIDER",
+        "min_erosion": 0,
+        "max_erosion": 100,
+        "text": {
+          "environment": "지원 물자가 인근 안전가옥에 도착했다. 직접 오퍼레이터를 보내 처리할지, 후방지원부에 맡길지 정해야 한다.",
+          "psychology": "누굴 비울 수 있는지 자체가 지금 부대의 여유를 말해 준다.",
+          "phenomenon": "1정/2정 모두 보급품 양은 동일. 디버프 오퍼 치료 가능."
+        }
+      }
+    ],
+    "choices": [
+      {
+        "choice_id": "rear_support",
+        "text": "후방지원부에 의뢰",
+        "next_room_id": "__EXIT__",
+        "transition_text": "가장 간단한 처리법으로 희망 3을 얻는다.",
+        "hope_change": 3
+      },
+      {
+        "choice_id": "dispatch_3_star",
+        "text": "오퍼레이터 파견 (3성 기준)",
+        "next_room_id": "__EXIT__",
+        "transition_text": "해당 층 전투에 참여할 수 없지만 다음 층에서 복귀하며 오리지늄각뿔 2를 가져온다.",
+        "add_tags": [
+          "DISPATCH_OPERATOR",
+          "RETURN_NEXT_FLOOR",
+          "HEAL_OPERATOR_DEBUFF_IF_PRESENT",
+          "CAN_RANK_UP_IF_ELIGIBLE"
+        ],
+        "ingots_change": 2
+      },
+      {
+        "choice_id": "dispatch_4_or_5_star",
+        "text": "오퍼레이터 파견 (4~5성 기준)",
+        "next_room_id": "__EXIT__",
+        "transition_text": "다음 층 복귀 보급품으로 오리지늄각뿔 4를 가져온다.",
+        "add_tags": [
+          "DISPATCH_OPERATOR",
+          "RETURN_NEXT_FLOOR",
+          "HEAL_OPERATOR_DEBUFF_IF_PRESENT",
+          "CAN_RANK_UP_IF_ELIGIBLE"
+        ],
+        "ingots_change": 4
+      },
+      {
+        "choice_id": "dispatch_6_star",
+        "text": "오퍼레이터 파견 (6성 기준)",
+        "next_room_id": "__EXIT__",
+        "transition_text": "다음 층 복귀 보급품으로 오리지늄각뿔 6을 가져온다.",
+        "add_tags": [
+          "DISPATCH_OPERATOR",
+          "RETURN_NEXT_FLOOR",
+          "HEAL_OPERATOR_DEBUFF_IF_PRESENT",
+          "CAN_RANK_UP_IF_ELIGIBLE"
+        ],
+        "ingots_change": 6
+      }
+    ],
+    "spawn_conditions": {
+      "floors": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "note": "긴급 수송 노드"
+    },
+    "source_ref": "44. 인원배치",
+    "source_subtitle": "긴급 파견",
+    "source_encounter_key": "인카운터_44",
+    "source_image_primary": "source/인카운터-분활/인카운터_44/Internet_20260312_082734_341.webp",
+    "source_image_refs": [
+      "source/인카운터-분활/인카운터_44/Internet_20260312_082734_341.webp",
+      "source/인카운터-분활/인카운터_44/Internet_20260312_082734_342.webp",
+      "source/인카운터-분활/인카운터_44/Internet_20260312_082734_343.webp",
+      "source/인카운터-분활/인카운터_44/Internet_20260312_082734_344.webp",
+      "source/인카운터-분활/인카운터_44/Internet_20260312_082734_345.webp",
+      "source/인카운터-분활/인카운터_44/Internet_20260312_082734_346.webp",
+      "source/인카운터-분활/인카운터_44/Internet_20260312_082734_347.webp",
+      "source/인카운터-분활/인카운터_44/Internet_20260312_082734_348.webp"
+    ]
+  },
+  {
+    "room_id": "is3_event_45_safe_house",
+    "display_name": "임해 안전가옥",
+    "node_type": "EVENT",
+    "narrative_variants": [
+      {
+        "tone": "OUTSIDER",
+        "min_erosion": 0,
+        "max_erosion": 100,
+        "text": {
+          "environment": "습기와 추위가 잠시 물러난 피난처. 음식은 따뜻하고 불빛은 안정적이며, 당장은 아무도 당신을 방해하지 않는다.",
+          "psychology": "안전하다는 감각은 늘 오래 가지 않지만, 그 짧은 시간조차 전략이 된다.",
+          "phenomenon": "잠깐 휴식은 고정, 나머지 다섯 선택지 중 셋이 무작위 등장. 인적자원 분대 강화 시 재활용 가능."
+        }
+      }
+    ],
+    "choices": [
+      {
+        "choice_id": "rest",
+        "text": "잠깐 휴식",
+        "next_room_id": "__EXIT__",
+        "transition_text": "최대 목표 HP 3을 얻는다.",
+        "max_hp_change": 3
+      },
+      {
+        "choice_id": "morale",
+        "text": "사기 진작",
+        "next_room_id": "__EXIT__",
+        "transition_text": "희망 3을 얻는다.",
+        "hope_change": 3
+      },
+      {
+        "choice_id": "fuel",
+        "text": "연료 추가",
+        "next_room_id": "__EXIT__",
+        "transition_text": "등불 15를 얻는다.",
+        "lantern_change": 15
+      },
+      {
+        "choice_id": "training",
+        "text": "훈련 강화",
+        "next_room_id": "__EXIT__",
+        "transition_text": "고급 물자배급권급 지원을 받는다.",
+        "add_tags": [
+          "GAIN_ADVANCED_SUPPLY_PACK"
+        ]
+      },
+      {
+        "choice_id": "pray",
+        "text": "묵묵히 기도",
+        "next_room_id": "__EXIT__",
+        "transition_text": "주사위 2를 얻는다.",
+        "dice_echo_change": 2
+      },
+      {
+        "choice_id": "reorganize",
+        "text": "재정비",
+        "next_room_id": "__EXIT__",
+        "transition_text": "편성 가능 인원수 +1.",
+        "operator_capacity_change": 1
+      }
+    ],
+    "spawn_conditions": {
+      "floors": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "note": "안전한 곳 노드"
+    },
+    "source_ref": "45. 임해 안전가옥",
+    "source_subtitle": "안전가옥",
+    "choice_pool_rule": "rest_fixed_plus_3_of_5",
+    "source_encounter_key": "인카운터_45",
+    "source_image_primary": "source/인카운터-분활/인카운터_45/Internet_20260312_082734_349.webp",
+    "source_image_refs": [
+      "source/인카운터-분활/인카운터_45/Internet_20260312_082734_349.webp",
+      "source/인카운터-분활/인카운터_45/Internet_20260312_082734_350.webp",
+      "source/인카운터-분활/인카운터_45/Internet_20260312_082734_351.webp"
+    ]
+  },
+  {
+    "room_id": "is3_event_46_tulip_commission",
+    "display_name": "암호 통신: 튤립",
+    "node_type": "EVENT",
+    "narrative_variants": [
+      {
+        "tone": "OUTSIDER",
+        "min_erosion": 0,
+        "max_erosion": 100,
+        "text": {
+          "environment": "통신 단말을 켜자 튤립으로부터 난이도가 다른 긴급 의뢰 세 건이 도착해 있다. 그녀는 늘 당신이 감당할 수 있을 만큼만 맡긴다.",
+          "psychology": "튤립의 의뢰는 부탁처럼 보이지만, 받아들이는 순간부터 긴 시간의 약속이 된다.",
+          "phenomenon": "마음가짐 분대는 완료 보상 수령 후 같은 난도의 추가 보상 선택 1회를 더 가진다."
+        }
+      }
+    ],
+    "choices": [
+      {
+        "choice_id": "hard",
+        "text": "까다로운 의뢰를 수락한다",
+        "next_room_id": "__EXIT__",
+        "transition_text": "어려운 장기 과제를 수락한다. 완료 후 까다로운 보상 풀에서 3개 중 1개를 고른다.",
+        "add_tags": [
+          "ACCEPT_TULIP_HARD_COMMISSION"
+        ],
+        "mission_types": [
+          "다음 4회의 전투 클리어, 적 HP/공격력 +30%",
+          "다음 4회의 전투 클리어, 배치 가능 인원수 -2",
+          "주사위 누적 6회 사용",
+          "열쇠 누적 3개 사용",
+          "등불 누적 15 획득"
+        ],
+        "reward_types": [
+          "희망 3 + 랜덤 오퍼레이터 1명 모집",
+          "랜덤 상급 소장품 1개",
+          "실드 12",
+          "오리지늄각뿔 8 + 열쇠 2",
+          "튤립의 비법"
+        ]
+      },
+      {
+        "choice_id": "challenging",
+        "text": "도전적인 의뢰를 수락한다",
+        "next_room_id": "__EXIT__",
+        "transition_text": "중간 난도 과제를 수락한다. 완료 후 도전 보상 풀에서 3개 중 1개를 고른다.",
+        "add_tags": [
+          "ACCEPT_TULIP_MEDIUM_COMMISSION"
+        ],
+        "mission_types": [
+          "주사위를 굴려 6 이상 획득",
+          "바다 괴물 적 누적 20마리 처치",
+          "디펜더/가드 없이 전투 2회 클리어",
+          "캐스터/스나이퍼 없이 전투 2회 클리어",
+          "메딕/서포터 없이 전투 2회 클리어",
+          "뱅가드/스페셜리스트 없이 전투 2회 클리어",
+          "오퍼레이터 랭크 상승 누적 3회",
+          "적 누적 50명 처치"
+        ],
+        "reward_types": [
+          "오리지늄각뿔 7",
+          "희망 3",
+          "랜덤 2개 직업 중 오퍼레이터 1명 모집",
+          "랜덤 소장품 1개",
+          "최대 목표 HP 4"
+        ]
+      },
+      {
+        "choice_id": "normal",
+        "text": "무난한 의뢰를 수락한다",
+        "next_room_id": "__EXIT__",
+        "transition_text": "짧은 과제를 수락한다. 완료 후 일반 보상 풀에서 3개 중 1개를 고른다.",
+        "add_tags": [
+          "ACCEPT_TULIP_EASY_COMMISSION"
+        ],
+        "mission_types": [
+          "작전 노드 누적 1회 진입",
+          "안전한 곳 누적 1회 진입",
+          "오리지늄각뿔 누적 10개 소모",
+          "신규 오퍼레이터 누적 2명 모집",
+          "우연한 만남 누적 2회 진입",
+          "주사위 1회 사용"
+        ],
+        "reward_types": [
+          "실드 3",
+          "오리지늄각뿔 5",
+          "열쇠 1",
+          "랜덤 소장품 1개",
+          "주사위 2"
+        ]
+      },
+      {
+        "choice_id": "leave",
+        "text": "단말을 끈다",
+        "next_room_id": "__EXIT__",
+        "transition_text": "이번엔 의뢰를 받지 않고 통신을 종료한다."
+      }
+    ],
+    "spawn_conditions": {
+      "floors": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "note": "지역의뢰 노드"
+    },
+    "source_ref": "46. 암호 통신: 튤립",
+    "source_subtitle": "튤립의 의뢰",
+    "source_encounter_key": "인카운터_46",
+    "source_image_primary": "source/인카운터-분활/인카운터_46/Internet_20260312_082734_352.webp",
+    "source_image_refs": [
+      "source/인카운터-분활/인카운터_46/Internet_20260312_082734_352.webp",
+      "source/인카운터-분활/인카운터_46/Internet_20260312_082734_353.webp",
+      "source/인카운터-분활/인카운터_46/Internet_20260312_082734_354.webp",
+      "source/인카운터-분활/인카운터_46/Internet_20260312_082734_355.webp",
+      "source/인카운터-분활/인카운터_46/Internet_20260312_082734_356.webp",
+      "source/인카운터-분활/인카운터_46/Internet_20260312_082734_357.webp",
+      "source/인카운터-분활/인카운터_46/Internet_20260312_082734_358.webp",
+      "source/인카운터-분활/인카운터_46/Internet_20260312_082734_359.webp"
+    ]
+  },
+  {
+    "room_id": "is3_event_46_tulip_hard_reward",
+    "display_name": "암호 통신: 튤립",
+    "node_type": "EVENT",
+    "narrative_variants": [
+      {
+        "tone": "OUTSIDER",
+        "min_erosion": 0,
+        "max_erosion": 100,
+        "text": {
+          "environment": "까다로운 의뢰를 마쳤다. 이제 무거운 보상을 고를 차례다.",
+          "psychology": "보상은 늘 늦게 오지만, 올 때는 무게를 숨기지 않는다.",
+          "phenomenon": "5개 보상 중 3개가 무작위 제시된다."
+        }
+      }
+    ],
+    "choices": [
+      {
+        "choice_id": "hope_operator",
+        "text": "희망 3 획득, 랜덤 오퍼레이터 1명 모집",
+        "next_room_id": "__EXIT__",
+        "transition_text": "고난의 대가로 인력과 의지를 함께 확보한다.",
+        "required_tags": [
+          "TULIP_HARD_COMPLETED"
+        ],
+        "hope_change": 3,
+        "add_tags": [
+          "GAIN_RANDOM_OPERATOR_ANY"
+        ]
+      },
+      {
+        "choice_id": "super_relic",
+        "text": "랜덤 상급 소장품 1개 획득",
+        "next_room_id": "__EXIT__",
+        "transition_text": "까다로운 임무에 어울리는 상급 유물을 챙긴다.",
+        "required_tags": [
+          "TULIP_HARD_COMPLETED"
+        ],
+        "add_tags": [
+          "GAIN_RANDOM_RELIC_SUPER_RARE"
+        ]
+      },
+      {
+        "choice_id": "shield",
+        "text": "실드 12 획득",
+        "next_room_id": "__EXIT__",
+        "transition_text": "가장 직접적인 생존 보상이다.",
+        "required_tags": [
+          "TULIP_HARD_COMPLETED"
+        ],
+        "shield_change": 12
+      },
+      {
+        "choice_id": "money_key",
+        "text": "오리지늄각뿔 8 획득, 열쇠 2 획득",
+        "next_room_id": "__EXIT__",
+        "transition_text": "장기 의뢰의 실속형 보상이다.",
+        "required_tags": [
+          "TULIP_HARD_COMPLETED"
+        ],
+        "ingots_change": 8,
+        "keys_change": 2
+      },
+      {
+        "choice_id": "tulip_salvage",
+        "text": "튤립의 비법을 획득한다",
+        "next_room_id": "__EXIT__",
+        "transition_text": "선택한 오퍼레이터 1명의 거부반응을 억제하는 비법을 얻는다.",
+        "required_tags": [
+          "TULIP_HARD_COMPLETED"
+        ],
+        "add_tags": [
+          "GAIN_RELIC_TULIPS_SECRET"
+        ]
+      }
+    ],
+    "spawn_conditions": {
+      "required_tags": [
+        "TULIP_HARD_COMPLETED"
+      ]
+    },
+    "source_ref": "46. 암호 통신: 튤립",
+    "source_subtitle": "튤립 보상 수령",
+    "choice_pool_rule": "show_3_of_5",
+    "source_encounter_key": "인카운터_46",
+    "source_image_primary": "source/인카운터-분활/인카운터_46/Internet_20260312_082734_352.webp",
+    "source_image_refs": [
+      "source/인카운터-분활/인카운터_46/Internet_20260312_082734_352.webp",
+      "source/인카운터-분활/인카운터_46/Internet_20260312_082734_353.webp",
+      "source/인카운터-분활/인카운터_46/Internet_20260312_082734_354.webp",
+      "source/인카운터-분활/인카운터_46/Internet_20260312_082734_355.webp",
+      "source/인카운터-분활/인카운터_46/Internet_20260312_082734_356.webp",
+      "source/인카운터-분활/인카운터_46/Internet_20260312_082734_357.webp",
+      "source/인카운터-분활/인카운터_46/Internet_20260312_082734_358.webp",
+      "source/인카운터-분활/인카운터_46/Internet_20260312_082734_359.webp"
+    ]
+  },
+  {
+    "room_id": "is3_event_46_tulip_medium_reward",
+    "display_name": "암호 통신: 튤립",
+    "node_type": "EVENT",
+    "narrative_variants": [
+      {
+        "tone": "OUTSIDER",
+        "min_erosion": 0,
+        "max_erosion": 100,
+        "text": {
+          "environment": "도전적인 의뢰를 마쳤다. 보상 수령이 가능하다.",
+          "psychology": "중간 난도의 약속은 즉물적인 보상으로 정산된다.",
+          "phenomenon": "5개 보상 중 3개가 무작위 제시된다."
+        }
+      }
+    ],
+    "choices": [
+      {
+        "choice_id": "ingots",
+        "text": "오리지늄각뿔 7 획득",
+        "next_room_id": "__EXIT__",
+        "transition_text": "현금성 보상이다.",
+        "required_tags": [
+          "TULIP_MEDIUM_COMPLETED"
+        ],
+        "ingots_change": 7
+      },
+      {
+        "choice_id": "hope",
+        "text": "희망 3 획득",
+        "next_room_id": "__EXIT__",
+        "transition_text": "의지를 회복한다.",
+        "required_tags": [
+          "TULIP_MEDIUM_COMPLETED"
+        ],
+        "hope_change": 3
+      },
+      {
+        "choice_id": "operator",
+        "text": "오퍼레이터 1명 모집",
+        "next_room_id": "__EXIT__",
+        "transition_text": "랜덤 2개 직업 중 1명을 고른다.",
+        "required_tags": [
+          "TULIP_MEDIUM_COMPLETED"
+        ],
+        "add_tags": [
+          "GAIN_RANDOM_OPERATOR_TWO_CLASSES"
+        ]
+      },
+      {
+        "choice_id": "relic",
+        "text": "랜덤 소장품 1개 획득",
+        "next_room_id": "__EXIT__",
+        "transition_text": "전력 상승형 보상.",
+        "required_tags": [
+          "TULIP_MEDIUM_COMPLETED"
+        ],
+        "add_tags": [
+          "GAIN_RANDOM_RELIC"
+        ]
+      },
+      {
+        "choice_id": "max_hp",
+        "text": "최대 목표 HP 4 획득",
+        "next_room_id": "__EXIT__",
+        "transition_text": "버틸 수 있는 폭이 넓어진다.",
+        "required_tags": [
+          "TULIP_MEDIUM_COMPLETED"
+        ],
+        "max_hp_change": 4
+      }
+    ],
+    "spawn_conditions": {
+      "required_tags": [
+        "TULIP_MEDIUM_COMPLETED"
+      ]
+    },
+    "source_ref": "46. 암호 통신: 튤립",
+    "source_subtitle": "튤립 보상 수령",
+    "choice_pool_rule": "show_3_of_5",
+    "source_encounter_key": "인카운터_46",
+    "source_image_primary": "source/인카운터-분활/인카운터_46/Internet_20260312_082734_352.webp",
+    "source_image_refs": [
+      "source/인카운터-분활/인카운터_46/Internet_20260312_082734_352.webp",
+      "source/인카운터-분활/인카운터_46/Internet_20260312_082734_353.webp",
+      "source/인카운터-분활/인카운터_46/Internet_20260312_082734_354.webp",
+      "source/인카운터-분활/인카운터_46/Internet_20260312_082734_355.webp",
+      "source/인카운터-분활/인카운터_46/Internet_20260312_082734_356.webp",
+      "source/인카운터-분활/인카운터_46/Internet_20260312_082734_357.webp",
+      "source/인카운터-분활/인카운터_46/Internet_20260312_082734_358.webp",
+      "source/인카운터-분활/인카운터_46/Internet_20260312_082734_359.webp"
+    ]
+  },
+  {
+    "room_id": "is3_event_46_tulip_easy_reward",
+    "display_name": "암호 통신: 튤립",
+    "node_type": "EVENT",
+    "narrative_variants": [
+      {
+        "tone": "OUTSIDER",
+        "min_erosion": 0,
+        "max_erosion": 100,
+        "text": {
+          "environment": "무난한 의뢰를 마쳤다. 가벼운 보상들이 준비돼 있다.",
+          "psychology": "가벼운 일은 가벼운 값으로 끝나지만, 그 덕에 다시 길을 이어 갈 수 있다.",
+          "phenomenon": "5개 보상 중 3개가 무작위 제시된다."
+        }
+      }
+    ],
+    "choices": [
+      {
+        "choice_id": "shield",
+        "text": "실드 3 획득",
+        "next_room_id": "__EXIT__",
+        "transition_text": "가장 무난한 생존 보상이다.",
+        "required_tags": [
+          "TULIP_EASY_COMPLETED"
+        ],
+        "shield_change": 3
+      },
+      {
+        "choice_id": "ingots",
+        "text": "오리지늄각뿔 5 획득",
+        "next_room_id": "__EXIT__",
+        "transition_text": "간단한 의뢰답게 현금성 보상이 주어진다.",
+        "required_tags": [
+          "TULIP_EASY_COMPLETED"
+        ],
+        "ingots_change": 5
+      },
+      {
+        "choice_id": "key",
+        "text": "열쇠 1 획득",
+        "next_room_id": "__EXIT__",
+        "transition_text": "짧은 의뢰가 한 칸 앞길을 더 보여 준다.",
+        "required_tags": [
+          "TULIP_EASY_COMPLETED"
+        ],
+        "keys_change": 1
+      },
+      {
+        "choice_id": "relic",
+        "text": "랜덤 소장품 1개 획득",
+        "next_room_id": "__EXIT__",
+        "transition_text": "작지만 확실한 강화다.",
+        "required_tags": [
+          "TULIP_EASY_COMPLETED"
+        ],
+        "add_tags": [
+          "GAIN_RANDOM_RELIC"
+        ]
+      },
+      {
+        "choice_id": "dice",
+        "text": "주사위 2 획득",
+        "next_room_id": "__EXIT__",
+        "transition_text": "다음 우연을 준비한다.",
+        "required_tags": [
+          "TULIP_EASY_COMPLETED"
+        ],
+        "dice_echo_change": 2
+      }
+    ],
+    "spawn_conditions": {
+      "required_tags": [
+        "TULIP_EASY_COMPLETED"
+      ]
+    },
+    "source_ref": "46. 암호 통신: 튤립",
+    "source_subtitle": "튤립 보상 수령",
+    "choice_pool_rule": "show_3_of_5",
+    "source_encounter_key": "인카운터_46",
+    "source_image_primary": "source/인카운터-분활/인카운터_46/Internet_20260312_082734_352.webp",
+    "source_image_refs": [
+      "source/인카운터-분활/인카운터_46/Internet_20260312_082734_352.webp",
+      "source/인카운터-분활/인카운터_46/Internet_20260312_082734_353.webp",
+      "source/인카운터-분활/인카운터_46/Internet_20260312_082734_354.webp",
+      "source/인카운터-분활/인카운터_46/Internet_20260312_082734_355.webp",
+      "source/인카운터-분활/인카운터_46/Internet_20260312_082734_356.webp",
+      "source/인카운터-분활/인카운터_46/Internet_20260312_082734_357.webp",
+      "source/인카운터-분활/인카운터_46/Internet_20260312_082734_358.webp",
+      "source/인카운터-분활/인카운터_46/Internet_20260312_082734_359.webp"
+    ]
+  },
+  {
+    "room_id": "is3_event_46_tulip_bonus_reward",
+    "display_name": "암호 통신: 튤립",
+    "node_type": "EVENT",
+    "narrative_variants": [
+      {
+        "tone": "OUTSIDER",
+        "min_erosion": 0,
+        "max_erosion": 100,
+        "text": {
+          "environment": "마음가짐 분대라면 기본 보상을 받은 뒤 남은 물자를 한 번 더 재분배할 수 있다.",
+          "psychology": "같은 보상도 준비된 사람에겐 한 번 더 열린다.",
+          "phenomenon": "마음가짐 분대 전용 추가 보상 규칙."
+        }
+      }
+    ],
+    "choices": [
+      {
+        "choice_id": "extra_reward",
+        "text": "추가 물자 선택",
+        "next_room_id": "__EXIT__",
+        "transition_text": "현재 난도의 보상 풀에서 다시 3개가 제시되고 그중 1개를 더 받는다.",
+        "required_tags": [
+          "MINDSET_SQUAD",
+          "TULIP_REWARD_ALREADY_CLAIMED"
+        ],
+        "add_tags": [
+          "CLAIM_TULIP_BONUS_REWARD"
+        ]
+      },
+      {
+        "choice_id": "leave",
+        "text": "떠난다",
+        "next_room_id": "__EXIT__",
+        "transition_text": "추가 보상 없이도 충분하다고 판단한다."
+      }
+    ],
+    "spawn_conditions": {
+      "required_tags": [
+        "MINDSET_SQUAD",
+        "TULIP_REWARD_ALREADY_CLAIMED"
+      ]
+    },
+    "source_ref": "46. 암호 통신: 튤립",
+    "source_subtitle": "튤립 추가 보상",
+    "source_encounter_key": "인카운터_46",
+    "source_image_primary": "source/인카운터-분활/인카운터_46/Internet_20260312_082734_352.webp",
+    "source_image_refs": [
+      "source/인카운터-분활/인카운터_46/Internet_20260312_082734_352.webp",
+      "source/인카운터-분활/인카운터_46/Internet_20260312_082734_353.webp",
+      "source/인카운터-분활/인카운터_46/Internet_20260312_082734_354.webp",
+      "source/인카운터-분활/인카운터_46/Internet_20260312_082734_355.webp",
+      "source/인카운터-분활/인카운터_46/Internet_20260312_082734_356.webp",
+      "source/인카운터-분활/인카운터_46/Internet_20260312_082734_357.webp",
+      "source/인카운터-분활/인카운터_46/Internet_20260312_082734_358.webp",
+      "source/인카운터-분활/인카운터_46/Internet_20260312_082734_359.webp"
+    ]
+  },
+  {
+    "room_id": "is3_event_31_treasure_party",
+    "display_name": "차근차근 유도",
+    "node_type": "EVENT",
+    "narrative_variants": [
+      {
+        "tone": "OUTSIDER",
+        "min_erosion": 0,
+        "max_erosion": 100,
+        "text": {
+          "environment": "살카즈 무리가 각양각색 보물상자와 춤추고 있다. 몇몇 상자는 스스로 뚜껑을 열고 닫으며 호응한다.",
+          "psychology": "춤추는 상자가 귀엽게 보인 순간 이미 함정의 절반은 성공한 셈이다.",
+          "phenomenon": "승리 시 많은 오리지늄각뿔 획득 가능."
+        }
+      }
+    ],
+    "choices": [
+      {
+        "choice_id": "join_party",
+        "text": "좋아! 난 파티를 좋아하니까!",
+        "next_room_id": "combat_is3_event_31_treasure_party",
+        "transition_text": "춤판에 끌려간 순간, 살카즈와 상자들이 동시에 적의를 드러낸다.",
+        "source_forced_combat_ref": "HARD_COMBAT_TREASURE_CHEST_PARTY",
+        "add_tags": [
+          "START_HARD_COMBAT",
+          "ON_COMBAT_VICTORY_GAIN_HIGH_INGOTS"
+        ]
+      },
+      {
+        "choice_id": "leave",
+        "text": "아나, 됐어",
+        "next_room_id": "__EXIT__",
+        "transition_text": "기묘한 파티엔 더 가까이 가지 않는다."
+      }
+    ],
+    "spawn_conditions": {
+      "floors": [
+        4,
+        5
+      ]
+    },
+    "source_ref": "31. 차근차근 유도",
+    "source_subtitle": "보물 상자 파티",
+    "source_encounter_key": "인카운터_31",
+    "source_image_primary": "source/인카운터-분활/인카운터_31/Internet_20260312_082734_293.webp",
+    "source_image_refs": [
+      "source/인카운터-분활/인카운터_31/Internet_20260312_082734_293.webp",
+      "source/인카운터-분활/인카운터_31/Internet_20260312_082734_294.webp",
+      "source/인카운터-분활/인카운터_31/Internet_20260312_082734_295.webp",
+      "source/인카운터-분활/인카운터_31/Internet_20260312_082734_296.webp",
+      "source/인카운터-분활/인카운터_31/Internet_20260312_082734_297.webp"
+    ]
+  },
+  {
+    "room_id": "is3_event_32_tearful_gaze",
+    "display_name": "나약한 껌딱지",
+    "node_type": "EVENT",
+    "narrative_variants": [
+      {
+        "tone": "OUTSIDER",
+        "min_erosion": 0,
+        "max_erosion": 100,
+        "text": {
+          "environment": "할 말이 있는 듯한 페로가 흐느끼며 당신 뒤를 따라온다. 가까이 가면 오히려 더 빨리 달아난다.",
+          "psychology": "의도를 알 수 없는 집착은 금세 짜증으로 변한다.",
+          "phenomenon": "1~2층 특수 전투 직면."
+        }
+      }
+    ],
+    "choices": [
+      {
+        "choice_id": "drive_away",
+        "text": "울 거면 딴 데 가서 울어",
+        "next_room_id": "combat_is3_event_32_tearful_gaze",
+        "transition_text": "참다못해 페로를 몰아붙이자 특수 전투로 이어진다.",
+        "source_forced_combat_ref": "SPECIAL_COMBAT_TEARFUL_GAZE",
+        "add_tags": [
+          "START_SPECIAL_COMBAT"
+        ]
+      },
+      {
+        "choice_id": "move_on",
+        "text": "걸음을 재촉한다",
+        "next_room_id": "__EXIT__",
+        "transition_text": "귀에 거슬리는 흐느낌을 무시하고 갈 길을 간다."
+      }
+    ],
+    "spawn_conditions": {
+      "floors": [
+        1,
+        2
+      ],
+      "zones": [
+        "zone_entrance",
+        "zone_trench"
+      ]
+    },
+    "source_ref": "32. 나약한 껌딱지",
+    "source_subtitle": "서글픈 눈빛",
+    "source_encounter_key": "인카운터_32",
+    "source_image_primary": "source/인카운터-분활/인카운터_32/Internet_20260312_082734_298.webp",
+    "source_image_refs": [
+      "source/인카운터-분활/인카운터_32/Internet_20260312_082734_298.webp",
+      "source/인카운터-분활/인카운터_32/Internet_20260312_082734_299.webp",
+      "source/인카운터-분활/인카운터_32/Internet_20260312_082734_300.webp",
+      "source/인카운터-분활/인카운터_32/Internet_20260312_082734_301.webp",
+      "source/인카운터-분활/인카운터_32/Internet_20260312_082734_302.webp",
+      "source/인카운터-분활/인카운터_32/Internet_20260312_082734_303.webp"
+    ]
+  },
+  {
+    "room_id": "is3_event_32_job_passion",
+    "display_name": "나약한 껌딱지",
+    "node_type": "EVENT",
+    "narrative_variants": [
+      {
+        "tone": "OUTSIDER",
+        "min_erosion": 0,
+        "max_erosion": 100,
+        "text": {
+          "environment": "그 페로가 또 나타났다. 이번엔 손에 든 종이를 가로채 보니 덕로드표 권익 양도 계약서다.",
+          "psychology": "눈물의 이유를 알아낸 뒤엔 연민보다 짜증이 먼저 치민다.",
+          "phenomenon": "4~5층 특수 전투 직면."
+        }
+      }
+    ],
+    "choices": [
+      {
+        "choice_id": "rage",
+        "text": "누가 그 망할 오리 밑에서 일한대!",
+        "next_room_id": "combat_is3_event_32_job_passion",
+        "transition_text": "계약서에 분노한 끝에 특수 전투가 벌어진다.",
+        "source_forced_combat_ref": "SPECIAL_COMBAT_JOB_PASSION",
+        "add_tags": [
+          "START_SPECIAL_COMBAT"
+        ]
+      },
+      {
+        "choice_id": "leave",
+        "text": "쓸데없는 참견은 안 하는 걸로",
+        "next_room_id": "__EXIT__",
+        "transition_text": "종이를 돌려주고 더는 엮이지 않기로 한다."
+      }
+    ],
+    "spawn_conditions": {
+      "floors": [
+        4,
+        5
+      ],
+      "zones": [
+        "zone_hotbed",
+        "zone_abyss"
+      ]
+    },
+    "source_ref": "32. 나약한 껌딱지",
+    "source_subtitle": "일 열정?",
+    "source_encounter_key": "인카운터_32",
+    "source_image_primary": "source/인카운터-분활/인카운터_32/Internet_20260312_082734_298.webp",
+    "source_image_refs": [
+      "source/인카운터-분활/인카운터_32/Internet_20260312_082734_298.webp",
+      "source/인카운터-분활/인카운터_32/Internet_20260312_082734_299.webp",
+      "source/인카운터-분활/인카운터_32/Internet_20260312_082734_300.webp",
+      "source/인카운터-분활/인카운터_32/Internet_20260312_082734_301.webp",
+      "source/인카운터-분활/인카운터_32/Internet_20260312_082734_302.webp",
+      "source/인카운터-분활/인카운터_32/Internet_20260312_082734_303.webp"
+    ]
+  },
+  {
+    "room_id": "is3_event_33_homecoming",
+    "display_name": "고향",
+    "node_type": "EVENT",
+    "narrative_variants": [
+      {
+        "tone": "OUTSIDER",
+        "min_erosion": 0,
+        "max_erosion": 100,
+        "text": {
+          "environment": "오래전 이베리아를 떠났던 선교사는 조국을 돕고 싶다며 현지 오퍼레이터와의 연락을 주선해 주겠다고 한다.",
+          "psychology": "고향을 그리워하는 사람 앞에선 돈, 신앙, 성의 모두가 협상 수단이 된다.",
+          "phenomenon": "신앙심 보여주기는 아이템 주사위를 소모하지 않는 판정."
+        }
+      }
+    ],
+    "choices": [
+      {
+        "choice_id": "show_sincerity",
+        "text": "성의를 표시한다",
+        "next_room_id": "__EXIT__",
+        "transition_text": "오리지늄각뿔 2를 내고 랜덤 2개 직업 중 한 명을 모집한다.",
+        "required_ingots_min": 2,
+        "ingots_change": -2,
+        "add_tags": [
+          "GAIN_RANDOM_OPERATOR_TWO_CLASSES"
+        ]
+      },
+      {
+        "choice_id": "tip_generously",
+        "text": "큰돈으로 사례한다",
+        "next_room_id": "__EXIT__",
+        "transition_text": "오리지늄각뿔 5를 내고 고급 인사배치서한급 모집 도움을 받는다.",
+        "required_ingots_min": 5,
+        "ingots_change": -5,
+        "add_tags": [
+          "GAIN_ADVANCED_RECRUITMENT_LETTER"
+        ]
+      },
+      {
+        "choice_id": "show_faith",
+        "text": "신앙심을 보여준다",
+        "next_room_id": "__EXIT__",
+        "transition_text": "주사위가 6 이상이면 고급 인사배치서한을 공짜로 얻는다.",
+        "skill_check": {
+          "type": "roll_gt",
+          "target": 5,
+          "consumes_dice": false
+        },
+        "success_add_tags": [
+          "GAIN_ADVANCED_RECRUITMENT_LETTER"
+        ]
+      },
+      {
+        "choice_id": "leave_it_to_fate",
+        "text": "운명에 맡긴다",
+        "next_room_id": "__EXIT__",
+        "transition_text": "선교사의 호의에만 감사하고 더 바라지 않는다."
+      }
+    ],
+    "spawn_conditions": {
+      "floors": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    "source_ref": "33. 고향",
+    "source_subtitle": "귀향",
+    "source_encounter_key": "인카운터_33",
+    "source_image_primary": "source/인카운터-분활/인카운터_33/Internet_20260312_082734_304.webp",
+    "source_image_refs": [
+      "source/인카운터-분활/인카운터_33/Internet_20260312_082734_304.webp",
+      "source/인카운터-분활/인카운터_33/Internet_20260312_082734_305.webp",
+      "source/인카운터-분활/인카운터_33/Internet_20260312_082734_306.webp"
+    ]
+  },
+  {
+    "room_id": "is3_event_34_kindling_tree",
+    "display_name": "생명의 다양성",
+    "node_type": "EVENT",
+    "narrative_variants": [
+      {
+        "tone": "OUTSIDER",
+        "min_erosion": 0,
+        "max_erosion": 100,
+        "text": {
+          "environment": "잎 없는 매끈한 나무를 베어 온 뒤 모닥불을 피우자 길 잃은 여행자들이 자연스럽게 모여들었다.",
+          "psychology": "모닥불은 사람을 불러들이지만, 누구를 들일지는 결국 당신 몫이다.",
+          "phenomenon": "유물 해금 조건 표기명은 '불쏘시개'."
+        }
+      }
+    ],
+    "choices": [
+      {
+        "choice_id": "sleep_easy",
+        "text": "시름 놓고 잔다",
+        "next_room_id": "__EXIT__",
+        "transition_text": "불침번을 서 주겠다는 여행자들 덕분에 새 전력이 합류한다.",
+        "add_tags": [
+          "GAIN_RANDOM_OPERATOR_TWO_CLASSES"
+        ]
+      },
+      {
+        "choice_id": "night_watch",
+        "text": "교대로 불침번을 선다",
+        "next_room_id": "__EXIT__",
+        "transition_text": "등불 10을 소모하고 특별 인사배치서한을 얻는다.",
+        "required_lantern_min": 10,
+        "lantern_change": -10,
+        "add_tags": [
+          "GAIN_SPECIAL_RECRUITMENT_LETTER"
+        ]
+      }
+    ],
+    "spawn_conditions": {
+      "floors": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    "source_ref": "34. 생명의 다양성",
+    "source_subtitle": "땔감나무",
+    "source_encounter_key": "인카운터_34",
+    "source_image_primary": "source/인카운터-분활/인카운터_34/Internet_20260312_082734_307.webp",
+    "source_image_refs": [
+      "source/인카운터-분활/인카운터_34/Internet_20260312_082734_307.webp",
+      "source/인카운터-분활/인카운터_34/Internet_20260312_082734_308.webp",
+      "source/인카운터-분활/인카운터_34/Internet_20260312_082734_309.webp",
+      "source/인카운터-분활/인카운터_34/Internet_20260312_082734_310.webp",
+      "source/인카운터-분활/인카운터_34/Internet_20260312_082734_311.webp",
+      "source/인카운터-분활/인카운터_34/Internet_20260312_082734_312.webp",
+      "source/인카운터-분활/인카운터_34/Internet_20260312_082734_313.webp",
+      "source/인카운터-분활/인카운터_34/Internet_20260312_082734_314.webp",
+      "source/인카운터-분활/인카운터_34/Internet_20260312_082734_315.webp"
+    ]
+  },
+  {
+    "room_id": "is3_event_34_reverence_for_fire",
+    "display_name": "생명의 다양성",
+    "node_type": "EVENT",
+    "narrative_variants": [
+      {
+        "tone": "OUTSIDER",
+        "min_erosion": 0,
+        "max_erosion": 100,
+        "text": {
+          "environment": "선교사들은 못 박힌 시테러를 화로에 태우며, 불만 있으면 시본도 타락한 인간도 모두 정화할 수 있다고 장담한다.",
+          "psychology": "불을 구원으로 믿는 광신은 반박 한마디에도 곧장 화형대가 된다.",
+          "phenomenon": "불 부정 선택은 등불 50 이상일 때만 가능하며 즉시 힘든 전투로 이어진다."
+        }
+      }
+    ],
+    "choices": [
+      {
+        "choice_id": "beg_for_fire",
+        "text": "고통받는 이를 위해 불을 간청한다",
+        "next_room_id": "__EXIT__",
+        "transition_text": "등유와 연고를 얻는다.",
+        "add_tags": [
+          "GAIN_RELIC_KEROSENE_AND_SALVE"
+        ],
+        "lantern_change": -30,
+        "add_operator_rejection_suppression": true
+      },
+      {
+        "choice_id": "deny_fire",
+        "text": "불은 이 대지를 구할 수 없다",
+        "next_room_id": "combat_is3_event_34_reverence_for_fire",
+        "transition_text": "선교사들은 당신을 심해 신도로 몰아 힘든 전투가 시작된다.",
+        "required_lantern_min": 50,
+        "source_forced_combat_ref": "HARD_COMBAT_FIRE_REVERENCE",
+        "add_tags": [
+          "START_HARD_COMBAT"
+        ]
+      },
+      {
+        "choice_id": "deflect",
+        "text": "적당히 둘러댄다",
+        "next_room_id": "__EXIT__",
+        "transition_text": "논쟁은 피하고 등불 15만 챙긴다.",
+        "lantern_change": 15
+      }
+    ],
+    "spawn_conditions": {
+      "floors": [
+        3,
+        4,
+        5
+      ]
+    },
+    "source_ref": "34. 생명의 다양성",
+    "source_subtitle": "불에 대한 공경",
+    "source_encounter_key": "인카운터_34",
+    "source_image_primary": "source/인카운터-분활/인카운터_34/Internet_20260312_082734_307.webp",
+    "source_image_refs": [
+      "source/인카운터-분활/인카운터_34/Internet_20260312_082734_307.webp",
+      "source/인카운터-분활/인카운터_34/Internet_20260312_082734_308.webp",
+      "source/인카운터-분활/인카운터_34/Internet_20260312_082734_309.webp",
+      "source/인카운터-분활/인카운터_34/Internet_20260312_082734_310.webp",
+      "source/인카운터-분활/인카운터_34/Internet_20260312_082734_311.webp",
+      "source/인카운터-분활/인카운터_34/Internet_20260312_082734_312.webp",
+      "source/인카운터-분활/인카운터_34/Internet_20260312_082734_313.webp",
+      "source/인카운터-분활/인카운터_34/Internet_20260312_082734_314.webp",
+      "source/인카운터-분활/인카운터_34/Internet_20260312_082734_315.webp"
+    ]
+  },
+  {
+    "room_id": "is3_event_35_lighthouse_keeper",
+    "display_name": "어두운 등대",
+    "node_type": "EVENT",
+    "narrative_variants": [
+      {
+        "tone": "OUTSIDER",
+        "min_erosion": 0,
+        "max_erosion": 100,
+        "text": {
+          "environment": "노인은 모래사장 위에 등대를 그리며 오래된 동료 모임을 기다리고 있었다. 파도는 이미 모든 흔적을 쓸어갔지만 그는 여전히 등대지기다.",
+          "psychology": "직업이 역사보다 오래 살아남을 때, 사람은 결국 자기 역할 자체가 된다.",
+          "phenomenon": "오퍼레이터 1명 랭크 상승 가능."
+        }
+      }
+    ],
+    "choices": [
+      {
+        "choice_id": "talk",
+        "text": "노인과 대화한다",
+        "next_room_id": "__EXIT__",
+        "transition_text": "현지 특산품을 선물로 받는다. 랭크 상승권과 고급 물자배급권을 얻는다.",
+        "add_tags": [
+          "GAIN_PROMOTION_TICKET",
+          "GAIN_ADVANCED_SUPPLY_PACK"
+        ],
+        "operator_rank_up_count": 1
+      }
+    ],
+    "spawn_conditions": {
+      "floors": [
+        3
+      ],
+      "zones": [
+        "zone_colony"
+      ]
+    },
+    "source_ref": "35. 어두운 등대",
+    "source_subtitle": "등대지기",
+    "source_encounter_key": "인카운터_35",
+    "source_image_primary": "source/인카운터-분활/인카운터_35/Internet_20260312_082734_316.webp",
+    "source_image_refs": [
+      "source/인카운터-분활/인카운터_35/Internet_20260312_082734_316.webp"
+    ]
+  },
+  {
+    "room_id": "is3_event_36_drowned_tavern",
+    "display_name": "침수된 주점",
+    "node_type": "EVENT",
+    "narrative_variants": [
+      {
+        "tone": "OUTSIDER",
+        "min_erosion": 0,
+        "max_erosion": 100,
+        "text": {
+          "environment": "늙은 에기르 과학자는 시테러 시체로 만든 장비를 내밀며, 당신이 더 많은 정보를 모아 주길 바란다고 말한다.",
+          "psychology": "유용한 연구는 늘 되살아나는 부산물의 위험까지 같이 따라온다.",
+          "phenomenon": "안 좋은 물건이 나올 수 있는 랜덤 소장품 이벤트."
+        }
+      }
+    ],
+    "choices": [
+      {
+        "choice_id": "use_it",
+        "text": "한번 써볼까",
+        "next_room_id": "__EXIT__",
+        "transition_text": "랜덤 소장품을 얻지만, 저주받은 물건이 섞일 수도 있다.",
+        "add_tags": [
+          "GAIN_RANDOM_RELIC_OR_BAD_RELIC"
+        ]
+      },
+      {
+        "choice_id": "leave",
+        "text": "아나, 됐어",
+        "next_room_id": "__EXIT__",
+        "transition_text": "살아나는 장비일지도 모른다는 경고를 더 무겁게 받아들인다."
+      }
+    ],
+    "spawn_conditions": {
+      "floors": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    "source_ref": "36. 침수된 주점",
+    "source_subtitle": "시본 학자",
+    "source_encounter_key": "인카운터_36",
+    "source_image_primary": "source/인카운터-분활/인카운터_36/Internet_20260312_082734_317.webp",
+    "source_image_refs": [
+      "source/인카운터-분활/인카운터_36/Internet_20260312_082734_317.webp",
+      "source/인카운터-분활/인카운터_36/Internet_20260312_082734_318.webp"
+    ]
+  },
+  {
+    "room_id": "is3_event_37_overseas_export",
+    "display_name": "사업 번창",
+    "node_type": "EVENT",
+    "narrative_variants": [
+      {
+        "tone": "OUTSIDER",
+        "min_erosion": 0,
+        "max_erosion": 100,
+        "text": {
+          "environment": "길가 캠핑카에선 컬럼비아인들이 맥주를 팔며 병 라벨을 떼어 내고 있다. 수출인지 위장인지 모를 일이다.",
+          "psychology": "상표를 떼는 손길은 장사와 도피 사이 어디쯤에 걸쳐 있다.",
+          "phenomenon": "등불 상태에 따라 화면은 달라지지만 핵심 보상은 동일하다."
+        }
+      }
+    ],
+    "choices": [
+      {
+        "choice_id": "buy_beer",
+        "text": "맥주를 사서 맛본다",
+        "next_room_id": "__EXIT__",
+        "transition_text": "오리지늄각뿔 5를 내고 희망 3을 얻는다.",
+        "required_ingots_min": 5,
+        "ingots_change": -5,
+        "hope_change": 3
+      },
+      {
+        "choice_id": "warn_them",
+        "text": "떠나라고 권한다",
+        "next_room_id": "__EXIT__",
+        "transition_text": "적어도 말은 해 줬다는 위안과 함께 희망 1이 남는다.",
+        "hope_change": 1
+      }
+    ],
+    "spawn_conditions": {
+      "floors": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    "source_ref": "37. 사업 번창",
+    "source_subtitle": "해외 수출",
+    "source_encounter_key": "인카운터_37",
+    "source_image_primary": "source/인카운터-분활/인카운터_37/Internet_20260312_082734_319.webp",
+    "source_image_refs": [
+      "source/인카운터-분활/인카운터_37/Internet_20260312_082734_319.webp",
+      "source/인카운터-분활/인카운터_37/Internet_20260312_082734_320.webp"
+    ]
+  },
+  {
+    "room_id": "is3_event_38_traditional_craft",
+    "display_name": "연장",
+    "node_type": "EVENT",
+    "narrative_variants": [
+      {
+        "tone": "OUTSIDER",
+        "min_erosion": 0,
+        "max_erosion": 100,
+        "text": {
+          "environment": "스스로를 기능공이라 소개한 노인은 더는 헌터가 남지 않았다고 말하면서도, 무기 두 자루를 당신에게 내민다.",
+          "psychology": "쓸모없는 노인이라 자조하면서도 손은 아직 무기를 버리지 못한다.",
+          "phenomenon": "해머는 기반암, 스피어는 파도 분쇄자."
+        }
+      }
+    ],
+    "choices": [
+      {
+        "choice_id": "take_hammer",
+        "text": "해머를 고른다",
+        "next_room_id": "__EXIT__",
+        "transition_text": "기반암을 얻는다.",
+        "add_tags": [
+          "GAIN_RELIC_BEDROCK"
+        ]
+      },
+      {
+        "choice_id": "take_spear",
+        "text": "스피어를 고른다",
+        "next_room_id": "__EXIT__",
+        "transition_text": "파도 분쇄자를 얻는다.",
+        "add_tags": [
+          "GAIN_RELIC_TIDE_BREAKER"
+        ]
+      },
+      {
+        "choice_id": "decline",
+        "text": "고르지 않는다",
+        "next_room_id": "__EXIT__",
+        "transition_text": "무기를 더 들고 다니기 불편하다는 핑계로 물러난다."
+      }
+    ],
+    "spawn_conditions": {
+      "floors": [
+        3,
+        4,
+        5
+      ]
+    },
+    "source_ref": "38. 연장",
+    "source_subtitle": "전통 기술",
+    "source_encounter_key": "인카운터_38",
+    "source_image_primary": "source/인카운터-분활/인카운터_38/Internet_20260312_082734_321.webp",
+    "source_image_refs": [
+      "source/인카운터-분활/인카운터_38/Internet_20260312_082734_321.webp",
+      "source/인카운터-분활/인카운터_38/Internet_20260312_082734_322.webp",
+      "source/인카운터-분활/인카운터_38/Internet_20260312_082734_323.webp",
+      "source/인카운터-분활/인카운터_38/Internet_20260312_082734_324.webp",
+      "source/인카운터-분활/인카운터_38/Internet_20260312_082734_325.webp"
+    ]
+  },
+  {
+    "room_id": "is3_event_39_disaster_messenger",
+    "display_name": "해안가 바위",
+    "node_type": "EVENT",
+    "narrative_variants": [
+      {
+        "tone": "OUTSIDER",
+        "min_erosion": 0,
+        "max_erosion": 100,
+        "text": {
+          "environment": "빅토리아 출신 재앙정보전달자가 높은 해안선에 비콘을 박고 측정 장치를 조절하고 있다. 그는 차라도 마시자며 임시 캠프로 당신을 부른다.",
+          "psychology": "관측자와 배달부의 경계에 선 사람은 정보와 열쇠를 같은 가치로 취급한다.",
+          "phenomenon": "열쇠 획득 이벤트."
+        }
+      }
+    ],
+    "choices": [
+      {
+        "choice_id": "talk",
+        "text": "전달자와 교류한다",
+        "next_room_id": "__EXIT__",
+        "transition_text": "말을 섞는 대가로 열쇠 1을 얻는다.",
+        "keys_change": 1
+      },
+      {
+        "choice_id": "gift",
+        "text": "선물을 건네준다",
+        "next_room_id": "__EXIT__",
+        "transition_text": "오리지늄각뿔 6을 써서 열쇠 2를 얻는다.",
+        "required_ingots_min": 6,
+        "ingots_change": -6,
+        "keys_change": 2
+      }
+    ],
+    "spawn_conditions": {
+      "floors": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    "source_ref": "39. 해안가 바위",
+    "source_subtitle": "재앙전보전달자",
+    "source_encounter_key": "인카운터_39",
+    "source_image_primary": "source/인카운터-분활/인카운터_39/Internet_20260312_082734_326.webp",
+    "source_image_refs": [
+      "source/인카운터-분활/인카운터_39/Internet_20260312_082734_326.webp",
+      "source/인카운터-분활/인카운터_39/Internet_20260312_082734_327.webp",
+      "source/인카운터-분활/인카운터_39/Internet_20260312_082734_328.webp",
+      "source/인카운터-분활/인카운터_39/Internet_20260312_082734_329.webp"
+    ]
+  },
+  {
+    "room_id": "is3_event_39_treasure_harbor",
+    "display_name": "해안가 바위",
+    "node_type": "EVENT",
+    "narrative_variants": [
+      {
+        "tone": "OUTSIDER",
+        "min_erosion": 0,
+        "max_erosion": 100,
+        "text": {
+          "environment": "숨겨 둔 보물을 찾고 있지만, 식물과 토양이 단단히 덮어 숨겨 놓았다. 뿔피리 하나가 해결책처럼 보인다.",
+          "psychology": "보물 앞에서 소음은 곧 선전포고다.",
+          "phenomenon": "2층 힘든 전투 직면."
+        }
+      }
+    ],
+    "choices": [
+      {
+        "choice_id": "blow_horn",
+        "text": "뿔피리를 분다",
+        "next_room_id": "combat_is3_event_39_treasure_harbor",
+        "transition_text": "현지인들이 '열렬히 환영'하며 나타난다. 이들을 때려눕히면 보물도 따라온다.",
+        "source_forced_combat_ref": "HARD_COMBAT_TREASURE_HARBOR",
+        "add_tags": [
+          "START_HARD_COMBAT",
+          "ON_COMBAT_VICTORY_GAIN_TREASURE"
+        ]
+      },
+      {
+        "choice_id": "leave",
+        "text": "조용히 떠난다",
+        "next_room_id": "__EXIT__",
+        "transition_text": "정말 그럴 가치가 있는지 다시 생각하고 발길을 돌린다."
+      }
+    ],
+    "spawn_conditions": {
+      "floors": [
+        2
+      ],
+      "zones": [
+        "zone_trench"
+      ]
+    },
+    "source_ref": "39. 해안가 바위",
+    "source_subtitle": "보물의 항만",
+    "source_encounter_key": "인카운터_39",
+    "source_image_primary": "source/인카운터-분활/인카운터_39/Internet_20260312_082734_326.webp",
+    "source_image_refs": [
+      "source/인카운터-분활/인카운터_39/Internet_20260312_082734_326.webp",
+      "source/인카운터-분활/인카운터_39/Internet_20260312_082734_327.webp",
+      "source/인카운터-분활/인카운터_39/Internet_20260312_082734_328.webp",
+      "source/인카운터-분활/인카운터_39/Internet_20260312_082734_329.webp"
+    ]
+  },
+  {
+    "room_id": "is3_event_40_storm_cloud",
+    "display_name": "재앙의 구름",
+    "node_type": "EVENT",
+    "narrative_variants": [
+      {
+        "tone": "OUTSIDER",
+        "min_erosion": 0,
+        "max_erosion": 100,
+        "text": {
+          "environment": "이토록 두꺼운 먹구름은 처음이다. 고속 회전하는 오리지늄 분진이 해수면마저 갈기갈기 찢어 버릴 기세다.",
+          "psychology": "재앙 앞에서는 분석보다 체념이 더 먼저 찾아온다.",
+          "phenomenon": "주사위 2 획득."
+        }
+      }
+    ],
+    "choices": [
+      {
+        "choice_id": "pray",
+        "text": "\"기도하라\"",
+        "next_room_id": "__EXIT__",
+        "transition_text": "자연 앞에서 할 수 있는 일은 기도뿐이었고, 그 대가로 주사위 2가 남는다.",
+        "dice_echo_change": 2
+      }
+    ],
+    "spawn_conditions": {
+      "floors": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    "source_ref": "40. 재앙의 구름",
+    "source_subtitle": "몰려든 먹구름",
+    "source_encounter_key": "인카운터_40",
+    "source_image_primary": "source/인카운터-분활/인카운터_40/Internet_20260312_082734_330.webp",
+    "source_image_refs": [
+      "source/인카운터-분활/인카운터_40/Internet_20260312_082734_330.webp"
+    ]
+  },
+  {
+    "room_id": "is3_event_21_mutual_help",
+    "display_name": "폐물을 보물로",
+    "node_type": "EVENT",
+    "narrative_variants": [
+      {
+        "tone": "OUTSIDER",
+        "min_erosion": 0,
+        "max_erosion": 100,
+        "text": {
+          "environment": "등대가 무너진 뒤, 사람들은 배낭을 열어 서로에게 빛을 선물한다. 한 에기르인은 당신이 모은 전투용 소장품을 다른 물건과 교환해도 좋다고 제안한다.",
+          "psychology": "가치의 기준이 무너진 세상에서도 교환 비율은 오히려 더 냉정해진다.",
+          "phenomenon": "교환 대상은 전투 관련 소장품 전용. 일반/희귀/저주 목록과 상급 목록이 따로 굴러간다."
+        }
+      }
+    ],
+    "choices": [
+      {
+        "choice_id": "trade_normal_or_rare",
+        "text": "교환한다",
+        "next_room_id": "__EXIT__",
+        "transition_text": "일반(8원) / 희귀(12원) / 저주(12원 취급) 전투 소장품을 바치면 희귀 전투 소장품 1개로 바꿔 준다.",
+        "required_tags": [
+          "HAS_TRADEABLE_COMBAT_RELIC_NORMAL_OR_RARE"
+        ],
+        "add_tags": [
+          "LOSE_SELECTED_COMBAT_RELIC",
+          "GAIN_RANDOM_RELIC_COMBAT_RARE"
+        ]
+      },
+      {
+        "choice_id": "trade_super_rare",
+        "text": "상급 전투 소장품을 교환한다",
+        "next_room_id": "__EXIT__",
+        "transition_text": "상급(16원) 전투 소장품을 바치면 같은 상급 전투 소장품 1개로 교환한다.",
+        "required_tags": [
+          "HAS_TRADEABLE_COMBAT_RELIC_SUPER_RARE"
+        ],
+        "add_tags": [
+          "LOSE_SELECTED_COMBAT_RELIC",
+          "GAIN_RANDOM_RELIC_COMBAT_SUPER_RARE"
+        ]
+      },
+      {
+        "choice_id": "decline",
+        "text": "사양한다",
+        "next_room_id": "__EXIT__",
+        "transition_text": "교환은 포기하고 잠시 쉬며 목표 HP 4를 회복한다.",
+        "hp_change": 4
+      }
+    ],
+    "spawn_conditions": {
+      "floors": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "note": "풍운제회 노드"
+    },
+    "source_ref": "21. 폐물을 보물로",
+    "source_subtitle": "상부상조",
+    "source_encounter_key": "인카운터_21",
+    "source_image_primary": "source/인카운터-분활/인카운터_21/Internet_20260312_082734_83.webp",
+    "source_image_refs": [
+      "source/인카운터-분활/인카운터_21/Internet_20260312_082734_83.webp",
+      "source/인카운터-분활/인카운터_21/Internet_20260312_082734_84.webp",
+      "source/인카운터-분활/인카운터_21/Internet_20260312_082734_85.webp",
+      "source/인카운터-분활/인카운터_21/Internet_20260312_082734_86.webp",
+      "source/인카운터-분활/인카운터_21/Internet_20260312_082734_87.webp",
+      "source/인카운터-분활/인카운터_21/Internet_20260312_082734_88.webp",
+      "source/인카운터-분활/인카운터_21/Internet_20260312_082734_89.webp"
+    ]
+  },
+  {
+    "room_id": "is3_event_22_last_wave_observer",
+    "display_name": "가망 없는 고수",
+    "node_type": "EVENT",
+    "narrative_variants": [
+      {
+        "tone": "OUTSIDER",
+        "min_erosion": 0,
+        "max_erosion": 100,
+        "text": {
+          "environment": "한 에기르인이 파도를 향해 한 발짝도 물러서지 않은 채 서 있다. 옆의 관측 장비 둘은 방금 파도에 휩쓸려 갔다.",
+          "psychology": "누군가는 끝까지 파도를 바라보고, 누군가는 그 결과만 챙겨 떠난다.",
+          "phenomenon": "신비한 랜덤 소장품에는 '소용돌이함', '바다 이정표'가 포함될 수 있다."
+        }
+      }
+    ],
+    "choices": [
+      {
+        "choice_id": "help_recover",
+        "text": "장비 회수를 도와준다",
+        "next_room_id": "__EXIT__",
+        "transition_text": "몸을 던져 장비를 건지는 대신 신비한 랜덤 소장품을 하나 얻는다.",
+        "required_hp_min": 1,
+        "hp_change": -1,
+        "add_tags": [
+          "GAIN_RANDOM_RELIC_MYSTERIOUS"
+        ]
+      },
+      {
+        "choice_id": "ask_result",
+        "text": "관측 결과를 물어본다",
+        "next_room_id": "__EXIT__",
+        "transition_text": "말뿐인 대가지만, 그가 본 파도의 결론은 당신의 여유를 조금 넓힌다.",
+        "max_hp_change": 1
+      },
+      {
+        "choice_id": "leave",
+        "text": "떠난다",
+        "next_room_id": "__EXIT__",
+        "transition_text": "관측자와 파도 사이에 끼어들지 않고 물러난다."
+      }
+    ],
+    "spawn_conditions": {
+      "floors": [
+        2
+      ],
+      "zones": [
+        "zone_trench"
+      ]
+    },
+    "source_ref": "22. 가망 없는 고수",
+    "source_subtitle": "최후의 파도 관측자",
+    "source_encounter_key": "인카운터_22",
+    "source_image_primary": "source/인카운터-분활/인카운터_22/Internet_20260312_082734_243.webp",
+    "source_image_refs": [
+      "source/인카운터-분활/인카운터_22/Internet_20260312_082734_243.webp",
+      "source/인카운터-분활/인카운터_22/Internet_20260312_082734_244.webp",
+      "source/인카운터-분활/인카운터_22/Internet_20260312_082734_245.webp"
+    ]
+  },
+  {
+    "room_id": "is3_event_23_madmans_obsession",
+    "display_name": "기사의 진 모습",
+    "node_type": "EVENT",
+    "narrative_variants": [
+      {
+        "tone": "OUTSIDER",
+        "min_erosion": 0,
+        "max_erosion": 100,
+        "text": {
+          "environment": "하늘의 불길이 기사의 견갑 위에 잔잔한 온기로 내려앉는다. 사방은 끝없는 파란 파도뿐이고, 보리 이삭이 누군가를 부른다.",
+          "psychology": "기사의 부름은 분노로도, 울부짖음으로도 응답할 수 있다.",
+          "phenomenon": "획득 즉시 기사 루트 시작. 기사 사망 시 별도 퇴행의 로시난테로 귀결."
+        }
+      }
+    ],
+    "choices": [
+      {
+        "choice_id": "rage",
+        "text": "분노",
+        "next_room_id": "__EXIT__",
+        "transition_text": "희망과 최대 희망 2를 태워 파도의 기운을 붙잡는다.",
+        "required_hope_min": 2,
+        "hope_change": -2,
+        "max_hope_change": -2,
+        "add_tags": [
+          "GAIN_RELIC_WAVES_GIFT",
+          "KNIGHT_ROUTE_ACTIVE",
+          "HAS_RELIC_WAVES_GIFT"
+        ]
+      },
+      {
+        "choice_id": "shout",
+        "text": "고함",
+        "next_room_id": "__EXIT__",
+        "transition_text": "주사위 1개를 소모하고 1 초과가 뜨면 같은 결과로 파도의 기운을 얻는다.",
+        "required_dice_echo_min": 1,
+        "dice_echo_change": -1,
+        "skill_check": {
+          "type": "roll_gt",
+          "target": 1,
+          "consumes_dice": true
+        },
+        "success_add_tags": [
+          "GAIN_RELIC_WAVES_GIFT",
+          "KNIGHT_ROUTE_ACTIVE",
+          "HAS_RELIC_WAVES_GIFT"
+        ]
+      }
+    ],
+    "spawn_conditions": {
+      "floors": [
+        1,
+        2,
+        3
+      ],
+      "note": "기사 루트 시작 이벤트"
+    },
+    "source_ref": "23. 기사의 진 모습",
+    "source_subtitle": "미치광이의 망념",
+    "source_encounter_key": "인카운터_23",
+    "source_image_primary": "source/인카운터-분활/인카운터_23/Internet_20260312_082734_246.webp",
+    "source_image_refs": [
+      "source/인카운터-분활/인카운터_23/Internet_20260312_082734_246.webp",
+      "source/인카운터-분활/인카운터_23/Internet_20260312_082734_247.webp",
+      "source/인카운터-분활/인카운터_23/Internet_20260312_082734_248.webp",
+      "source/인카운터-분활/인카운터_23/Internet_20260312_082734_249.webp",
+      "source/인카운터-분활/인카운터_23/Internet_20260312_082734_250.webp",
+      "source/인카운터-분활/인카운터_23/Internet_20260312_082734_251.webp",
+      "source/인카운터-분활/인카운터_23/Internet_20260312_082734_252.webp",
+      "source/인카운터-분활/인카운터_23/Internet_20260312_082734_253.webp",
+      "source/인카운터-분활/인카운터_23/Internet_20260312_082734_254.webp"
+    ]
+  },
+  {
+    "room_id": "is3_event_24_steadfast_knight",
+    "display_name": "항쟁",
+    "node_type": "EVENT",
+    "narrative_variants": [
+      {
+        "tone": "OUTSIDER",
+        "min_erosion": 0,
+        "max_erosion": 100,
+        "text": {
+          "environment": "거울처럼 잔잔한 바다 위에서 기사는 자신의 그림자와 마주한다. 하늘과 바다는 손을 잡고 그를 사지로 밀어 넣는다.",
+          "psychology": "세상이 기사의 적이라면, 남는 건 더 버틸지 외면할지의 선택뿐이다.",
+          "phenomenon": "기사 루트 진행 중 4층 이하에서 출현. '기사의 피와 뼈'는 보스전 보조용, '운명의 장난'은 자원형 보상."
+        }
+      }
+    ],
+    "choices": [
+      {
+        "choice_id": "struggle",
+        "text": "고투",
+        "next_room_id": "__EXIT__",
+        "transition_text": "가짜 기사와의 항쟁 끝에 기사의 피와 뼈를 손에 넣는다.",
+        "add_tags": [
+          "GAIN_RELIC_KNIGHTS_BLOOD_AND_BONE",
+          "HAS_RELIC_KNIGHTS_BLOOD_AND_BONE"
+        ]
+      },
+      {
+        "choice_id": "defy",
+        "text": "반항",
+        "next_room_id": "__EXIT__",
+        "transition_text": "자신의 몸을 깎아 운명의 장난을 움켜쥔다.",
+        "required_hp_min": 2,
+        "hp_change": -2,
+        "add_tags": [
+          "GAIN_RELIC_FICKLE_FATE",
+          "HAS_RELIC_FICKLE_FATE"
+        ],
+        "ingots_change": 10,
+        "keys_change": 1
+      },
+      {
+        "choice_id": "drift",
+        "text": "표류",
+        "next_room_id": "__EXIT__",
+        "transition_text": "미신 같은 광경을 더 보지 않기로 한다."
+      }
+    ],
+    "spawn_conditions": {
+      "floors": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "required_tags": [
+        "KNIGHT_ROUTE_ACTIVE"
+      ]
+    },
+    "source_ref": "24. 항쟁",
+    "source_subtitle": "여전한 기사",
+    "source_encounter_key": "인카운터_24",
+    "source_image_primary": "source/인카운터-분활/인카운터_24/Internet_20260312_082734_255.webp",
+    "source_image_refs": [
+      "source/인카운터-분활/인카운터_24/Internet_20260312_082734_255.webp",
+      "source/인카운터-분활/인카운터_24/Internet_20260312_082734_256.webp",
+      "source/인카운터-분활/인카운터_24/Internet_20260312_082734_257.webp",
+      "source/인카운터-분활/인카운터_24/Internet_20260312_082734_258.webp",
+      "source/인카운터-분활/인카운터_24/Internet_20260312_082734_259.webp",
+      "source/인카운터-분활/인카운터_24/Internet_20260312_082734_260.webp",
+      "source/인카운터-분활/인카운터_24/Internet_20260312_082734_261.webp",
+      "source/인카운터-분활/인카운터_24/Internet_20260312_082734_262.webp"
+    ]
+  },
+  {
+    "room_id": "is3_event_25_gathering_storm",
+    "display_name": "다가온 폭풍우",
+    "node_type": "EVENT",
+    "narrative_variants": [
+      {
+        "tone": "OUTSIDER",
+        "min_erosion": 0,
+        "max_erosion": 100,
+        "text": {
+          "environment": "심해 주교의 문서에는 어비설 헌터를 바다로 속여들이는 계획과 시본의 기원에 대한 연구가 적혀 있다.",
+          "psychology": "악몽 같은 보고서일수록 더 많은 진실을 품고 있다.",
+          "phenomenon": "이샤믈라 루트 1단계 시작."
+        }
+      }
+    ],
+    "choices": [
+      {
+        "choice_id": "infiltrate",
+        "text": "심해에 잠입한다",
+        "next_room_id": "__EXIT__",
+        "transition_text": "문서를 챙겨 주교의 연구를 손에 넣는다.",
+        "add_tags": [
+          "GAIN_RELIC_BISHOPS_RESEARCH",
+          "ISHAR_ROUTE_STAGE1",
+          "HAS_RELIC_BISHOPS_RESEARCH"
+        ]
+      }
+    ],
+    "spawn_conditions": {
+      "floors": [
+        1,
+        2,
+        3
+      ],
+      "note": "이샤믈라 루트 시작"
+    },
+    "source_ref": "25. 다가온 폭풍우",
+    "source_subtitle": "발단",
+    "source_encounter_key": "인카운터_25",
+    "source_image_primary": "source/인카운터-분활/인카운터_25/Internet_20260312_082734_263.webp",
+    "source_image_refs": [
+      "source/인카운터-분활/인카운터_25/Internet_20260312_082734_263.webp",
+      "source/인카운터-분활/인카운터_25/Internet_20260312_082734_264.webp"
+    ]
+  },
+  {
+    "room_id": "is3_event_26_heart_of_caerula",
+    "display_name": "랩 카이룰라",
+    "node_type": "EVENT",
+    "narrative_variants": [
+      {
+        "tone": "OUTSIDER",
+        "min_erosion": 0,
+        "max_erosion": 100,
+        "text": {
+          "environment": "미즈키와 함께 오래 봉인된 실험실에 들어섰다. 경비 시설은 당신의 얼굴을 인식하자마자 잠금을 풀었다.",
+          "psychology": "실험실은 오래 죽어 있었지만, 당신에게만은 여전히 입구를 열어 준다.",
+          "phenomenon": "정원 탐색은 고정, 나머지 다섯 탐색 중 셋이 무작위 제시된다."
+        }
+      }
+    ],
+    "choices": [
+      {
+        "choice_id": "garden",
+        "text": "정원 탐색",
+        "next_room_id": "__EXIT__",
+        "transition_text": "괴이한 소장품 하나를 얻는다. 그 정체는 '하트 오브 카이룰라'이며, 획득 시 등불 -50과 거부반응이 붙는다.",
+        "add_tags": [
+          "GAIN_RELIC_HEART_OF_CAERULA",
+          "ISHAR_ROUTE_CONFIRMED",
+          "HAS_RELIC_HEART_OF_CAERULA"
+        ],
+        "lantern_change": -50,
+        "add_operator_rejection": true
+      },
+      {
+        "choice_id": "warehouse",
+        "text": "창고 탐색",
+        "next_room_id": "__EXIT__",
+        "transition_text": "낡은 물자 속에서 오리지늄각뿔 13을 건진다.",
+        "required_lantern_min": 20,
+        "lantern_change": -20,
+        "ingots_change": 13
+      },
+      {
+        "choice_id": "laboratory",
+        "text": "연구소 탐색",
+        "next_room_id": "__EXIT__",
+        "transition_text": "랜덤 소장품 1개를 확보한다.",
+        "required_lantern_min": 20,
+        "lantern_change": -20,
+        "add_tags": [
+          "GAIN_RANDOM_RELIC"
+        ]
+      },
+      {
+        "choice_id": "cafeteria",
+        "text": "식당 탐색",
+        "next_room_id": "__EXIT__",
+        "transition_text": "비축 식량과 설비를 통해 최대 목표 HP 6을 얻는다.",
+        "required_lantern_min": 20,
+        "lantern_change": -20,
+        "max_hp_change": 6
+      },
+      {
+        "choice_id": "dormitory",
+        "text": "생활관 탐색",
+        "next_room_id": "__EXIT__",
+        "transition_text": "주사위 5개를 회수한다.",
+        "required_lantern_min": 20,
+        "lantern_change": -20,
+        "dice_echo_change": 5
+      },
+      {
+        "choice_id": "office",
+        "text": "사무실 탐색",
+        "next_room_id": "__EXIT__",
+        "transition_text": "희망 5를 얻는다.",
+        "required_lantern_min": 20,
+        "lantern_change": -20,
+        "hope_change": 5
+      }
+    ],
+    "spawn_conditions": {
+      "floors": [
+        4,
+        5
+      ],
+      "required_tags": [
+        "HAS_RELIC_BISHOPS_RESEARCH"
+      ]
+    },
+    "source_ref": "26. 랩 카이룰라",
+    "source_subtitle": "하트 오브 카이룰라",
+    "choice_pool_rule": "garden_fixed_plus_3_of_5",
+    "source_encounter_key": "인카운터_26",
+    "source_image_primary": "source/인카운터-분활/인카운터_26/Internet_20260312_082734_265.webp",
+    "source_image_refs": [
+      "source/인카운터-분활/인카운터_26/Internet_20260312_082734_265.webp",
+      "source/인카운터-분활/인카운터_26/Internet_20260312_082734_266.webp",
+      "source/인카운터-분활/인카운터_26/Internet_20260312_082734_267.webp",
+      "source/인카운터-분활/인카운터_26/Internet_20260312_082734_268.webp",
+      "source/인카운터-분활/인카운터_26/Internet_20260312_082734_269.webp"
+    ]
+  },
+  {
+    "room_id": "is3_event_27_hymn",
+    "display_name": "확정",
+    "node_type": "EVENT",
+    "narrative_variants": [
+      {
+        "tone": "OUTSIDER",
+        "min_erosion": 0,
+        "max_erosion": 100,
+        "text": {
+          "environment": "그것의 거처 옆, 시테러의 손길이 닿지 않은 모래사장에는 부서진 동상과 잠든 미녀 둘만이 남아 있다.",
+          "psychology": "슬픔과 매혹이 뒤엉킨 정적은 오히려 더 선명한 찬가처럼 남는다.",
+          "phenomenon": "이샤믈라 루트 연계 추가 유물."
+        }
+      }
+    ],
+    "choices": [
+      {
+        "choice_id": "kiss_forehead",
+        "text": "이마에 키스하고 유물을 챙긴다",
+        "next_room_id": "__EXIT__",
+        "transition_text": "절창을 얻고, 동시에 계시 2종이 부여된다.",
+        "add_tags": [
+          "GAIN_RELIC_FINALE_ODE",
+          "GAIN_TWO_REVELATIONS"
+        ]
+      }
+    ],
+    "spawn_conditions": {
+      "floors": [
+        4,
+        5
+      ],
+      "required_tags": [
+        "HAS_RELIC_BISHOPS_RESEARCH",
+        "HAS_RELIC_HEART_OF_CAERULA"
+      ]
+    },
+    "source_ref": "27. 확정",
+    "source_subtitle": "찬가",
+    "source_encounter_key": "인카운터_27",
+    "source_image_primary": "source/인카운터-분활/인카운터_27/Internet_20260312_082734_270.webp",
+    "source_image_refs": [
+      "source/인카운터-분활/인카운터_27/Internet_20260312_082734_270.webp",
+      "source/인카운터-분활/인카운터_27/Internet_20260312_082734_271.webp",
+      "source/인카운터-분활/인카운터_27/Internet_20260312_082734_272.webp"
+    ]
+  },
+  {
+    "room_id": "is3_event_28_lost_stele",
+    "display_name": "잃어버린 비석",
+    "node_type": "EVENT",
+    "narrative_variants": [
+      {
+        "tone": "OUTSIDER",
+        "min_erosion": 0,
+        "max_erosion": 100,
+        "text": {
+          "environment": "영혼 비석의 파편은 끊임없이 문장을 바꾸며 수많은 가능성을 읊는다. 미즈키는 그 정보를 더 보지 말라고 경고한다.",
+          "psychology": "가능성의 서술은 유혹적이지만, 더 읽을수록 위매니에게도 읽히게 된다.",
+          "phenomenon": "원더랜드 분기 진입. 실패 시 목표 HP -30."
+        }
+      }
+    ],
+    "choices": [
+      {
+        "choice_id": "hear_mizuki",
+        "text": "미즈키의 의견을 들어본다",
+        "next_room_id": "__EXIT__",
+        "transition_text": "경고를 따르고 랜덤 소장품 하나를 챙긴 채 물러난다.",
+        "add_tags": [
+          "GAIN_RANDOM_RELIC"
+        ]
+      },
+      {
+        "choice_id": "remove_mark",
+        "text": "열쇠 1을 소모해서 명흔을 제거한다",
+        "next_room_id": "combat_is3_event_28_wonderland",
+        "transition_text": "영혼 비석은 당신의 의식을 짙푸른 요람으로 끌고 간다. 이후 프로스트 디재스터 / 녹슨 망치 전사 / 툼스톤 중 하나와 싸운다.",
+        "required_keys_min": 1,
+        "keys_change": -1,
+        "source_forced_combat_ref": "WONDERLAND_BRANCH_RANDOM_BOSS",
+        "add_tags": [
+          "ENTER_WONDERLAND_BRANCH"
+        ],
+        "failure_penalty": {
+          "hp_loss": 30
+        }
+      }
+    ],
+    "spawn_conditions": {
+      "floors": [
+        3,
+        4,
+        5
+      ],
+      "note": "원더랜드 노드"
+    },
+    "source_ref": "28. 잃어버린 비석",
+    "source_subtitle": "관찰",
+    "source_encounter_key": "인카운터_28",
+    "source_image_primary": "source/인카운터-분활/인카운터_28/Internet_20260312_082734_273.webp",
+    "source_image_refs": [
+      "source/인카운터-분활/인카운터_28/Internet_20260312_082734_273.webp",
+      "source/인카운터-분활/인카운터_28/Internet_20260312_082734_274.webp",
+      "source/인카운터-분활/인카운터_28/Internet_20260312_082734_275.webp",
+      "source/인카운터-분활/인카운터_28/Internet_20260312_082734_276.webp",
+      "source/인카운터-분활/인카운터_28/Internet_20260312_082734_277.webp",
+      "source/인카운터-분활/인카운터_28/Internet_20260312_082734_278.webp",
+      "source/인카운터-분활/인카운터_28/Internet_20260312_082734_279.webp",
+      "source/인카운터-분활/인카운터_28/Internet_20260312_082734_280.webp",
+      "source/인카운터-분활/인카운터_28/Internet_20260312_082734_281.webp"
+    ]
+  },
+  {
+    "room_id": "is3_event_29_doctors_will",
+    "display_name": "의사의 고집",
+    "node_type": "EVENT",
+    "narrative_variants": [
+      {
+        "tone": "OUTSIDER",
+        "min_erosion": 0,
+        "max_erosion": 100,
+        "text": {
+          "environment": "학문이 귀해진 시대, 홀로 약초를 개는 떠돌이 의사는 당신에게 자신을 지켜 달라고 부탁한다.",
+          "psychology": "말을 섞느냐 마느냐가 이후의 성가심과 구원의 경로를 가른다.",
+          "phenomenon": "주사위 6 이상 시 랜덤 소장품 고급화."
+        }
+      }
+    ],
+    "choices": [
+      {
+        "choice_id": "talk",
+        "text": "의사와 이야기를 나눈다",
+        "next_room_id": "__EXIT__",
+        "transition_text": "랜덤 소장품 1개와 휴대용 경전을 얻는다. 주사위가 6 이상이었다면 랜덤 소장품의 등급이 희귀/상급으로 상승한다.",
+        "add_tags": [
+          "GAIN_RANDOM_RELIC",
+          "GAIN_RELIC_PORTABLE_SCRIPTURE",
+          "DOCTOR_SCRIPTURE_PATH",
+          "HAS_RELIC_PORTABLE_SCRIPTURE"
+        ],
+        "dice_echo_bonus_on_roll_gte_6": "UPGRADE_RANDOM_RELIC_TO_RARE_OR_SUPER_RARE"
+      },
+      {
+        "choice_id": "silent",
+        "text": "아무 말도 하지 않는다",
+        "next_room_id": "__EXIT__",
+        "transition_text": "의사의 부탁을 조용히 받아들이고 나이트선 리프를 받는다.",
+        "add_tags": [
+          "GAIN_RELIC_NIGHTSUN_LEAF",
+          "DOCTOR_LEAF_PATH",
+          "HAS_RELIC_NIGHTSUN_LEAF"
+        ],
+        "lantern_change": 5
+      }
+    ],
+    "spawn_conditions": {
+      "floors": [
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    "source_ref": "29. 의사의 고집",
+    "source_subtitle": "의사의 의지",
+    "source_encounter_key": "인카운터_29",
+    "source_image_primary": "source/인카운터-분활/인카운터_29/Internet_20260312_082734_282.webp",
+    "source_image_refs": [
+      "source/인카운터-분활/인카운터_29/Internet_20260312_082734_282.webp",
+      "source/인카운터-분활/인카운터_29/Internet_20260312_082734_283.webp",
+      "source/인카운터-분활/인카운터_29/Internet_20260312_082734_284.webp",
+      "source/인카운터-분활/인카운터_29/Internet_20260312_082734_285.webp",
+      "source/인카운터-분활/인카운터_29/Internet_20260312_082734_286.webp"
+    ]
+  },
+  {
+    "room_id": "is3_event_30_guard_principle_scripture",
+    "display_name": "위병의 원칙",
+    "node_type": "EVENT",
+    "narrative_variants": [
+      {
+        "tone": "OUTSIDER",
+        "min_erosion": 0,
+        "max_erosion": 100,
+        "text": {
+          "environment": "당신이 꺼낸 물건을 보자 위병들은 그 성물이 도둑맞은 유물이라며 당신을 체포하려 든다.",
+          "psychology": "도와준 흔적이 오히려 용의의 증거가 된다.",
+          "phenomenon": "29번에서 경전을 받은 경우의 전투 분기."
+        }
+      }
+    ],
+    "choices": [
+      {
+        "choice_id": "enter_battle",
+        "text": "전투 돌입",
+        "next_room_id": "combat_is3_event_30_guard_principle",
+        "transition_text": "떠돌이 의사와 함께 위병들의 오해를 힘으로 뚫어야 한다.",
+        "source_forced_combat_ref": "HARD_COMBAT_TRUTH",
+        "add_tags": [
+          "START_HARD_COMBAT"
+        ]
+      }
+    ],
+    "spawn_conditions": {
+      "floors": [
+        4,
+        5
+      ],
+      "required_tags": [
+        "DOCTOR_SCRIPTURE_PATH"
+      ]
+    },
+    "source_ref": "30. 위병의 원칙",
+    "source_subtitle": "어리석은 자의 마음",
+    "source_encounter_key": "인카운터_30",
+    "source_image_primary": "source/인카운터-분활/인카운터_30/Internet_20260312_082734_287.webp",
+    "source_image_refs": [
+      "source/인카운터-분활/인카운터_30/Internet_20260312_082734_287.webp",
+      "source/인카운터-분활/인카운터_30/Internet_20260312_082734_288.webp",
+      "source/인카운터-분활/인카운터_30/Internet_20260312_082734_289.webp",
+      "source/인카운터-분활/인카운터_30/Internet_20260312_082734_290.webp",
+      "source/인카운터-분활/인카운터_30/Internet_20260312_082734_291.webp",
+      "source/인카운터-분활/인카운터_30/Internet_20260312_082734_292.webp"
+    ]
+  },
+  {
+    "room_id": "is3_event_30_guard_principle_leaf",
+    "display_name": "위병의 원칙",
+    "node_type": "EVENT",
+    "narrative_variants": [
+      {
+        "tone": "OUTSIDER",
+        "min_erosion": 0,
+        "max_erosion": 100,
+        "text": {
+          "environment": "위병들에게 약초 사용법을 알려 주자, 그들은 의사를 심해 신도로 오해할 뻔했다며 사과하고 보상을 약속한다.",
+          "psychology": "침묵이 낳은 신뢰는 싸움 없이도 뜻밖의 보상으로 돌아온다.",
+          "phenomenon": "29번에서 나이트선 리프를 받은 경우의 비전투 분기."
+        }
+      }
+    ],
+    "choices": [
+      {
+        "choice_id": "accept_revelation",
+        "text": "계시를 받는다",
+        "next_room_id": "__EXIT__",
+        "transition_text": "대성당 퍼즐을 얻고 계시 1종을 함께 받는다.",
+        "add_tags": [
+          "GAIN_RELIC_CATHEDRAL_PUZZLE",
+          "GAIN_ONE_REVELATION"
+        ]
+      },
+      {
+        "choice_id": "take_money",
+        "text": "돈을 받는다",
+        "next_room_id": "__EXIT__",
+        "transition_text": "보상 대신 오리지늄각뿔 30을 챙긴다.",
+        "ingots_change": 30
+      }
+    ],
+    "spawn_conditions": {
+      "floors": [
+        4,
+        5
+      ],
+      "required_tags": [
+        "DOCTOR_LEAF_PATH"
+      ]
+    },
+    "source_ref": "30. 위병의 원칙",
+    "source_subtitle": "어리석은 자의 마음",
+    "source_encounter_key": "인카운터_30",
+    "source_image_primary": "source/인카운터-분활/인카운터_30/Internet_20260312_082734_287.webp",
+    "source_image_refs": [
+      "source/인카운터-분활/인카운터_30/Internet_20260312_082734_287.webp",
+      "source/인카운터-분활/인카운터_30/Internet_20260312_082734_288.webp",
+      "source/인카운터-분활/인카운터_30/Internet_20260312_082734_289.webp",
+      "source/인카운터-분활/인카운터_30/Internet_20260312_082734_290.webp",
+      "source/인카운터-분활/인카운터_30/Internet_20260312_082734_291.webp",
+      "source/인카운터-분활/인카운터_30/Internet_20260312_082734_292.webp"
+    ]
+  },
+  {
+    "room_id": "is3_event_11_survival_stage1",
+    "display_name": "껍데기 까기",
+    "node_type": "EVENT",
+    "narrative_variants": [
+      {
+        "tone": "OUTSIDER",
+        "min_erosion": 0,
+        "max_erosion": 100,
+        "text": {
+          "environment": "원주민들의 신뢰를 얻은 뒤, 당신은 시테러의 알 분비물을 가공하는 비밀 공장 같은 동굴 깊숙이 안내받았다.",
+          "psychology": "끔찍한 진실을 아직 모르는 상태에선 이 일도 그저 수익성 있는 노동처럼 보인다.",
+          "phenomenon": "1단계 시작. 수락 시 다음 단계로 진행."
+        }
+      }
+    ],
+    "choices": [
+      {
+        "choice_id": "take_job",
+        "text": "보수도 좋아 보인다",
+        "next_room_id": "is3_event_11_survival_stage2",
+        "transition_text": "입문용 작업을 맡으며 오리지늄각뿔 몇 개를 먼저 받는다.",
+        "ingots_change": 2
+      }
+    ],
+    "spawn_conditions": {
+      "floors": [
+        4
+      ],
+      "zones": [
+        "zone_hotbed"
+      ]
+    },
+    "source_ref": "11. 껍데기 까기",
+    "source_subtitle": "생존을 위해",
+    "source_encounter_key": "인카운터_11",
+    "source_image_primary": "source/인카운터-분활/인카운터_11/Internet_20260312_082734_37.webp",
+    "source_image_refs": [
+      "source/인카운터-분활/인카운터_11/Internet_20260312_082734_37.webp",
+      "source/인카운터-분활/인카운터_11/Internet_20260312_082734_38.webp",
+      "source/인카운터-분활/인카운터_11/Internet_20260312_082734_39.webp"
+    ]
+  },
+  {
+    "room_id": "is3_event_11_survival_stage2",
+    "display_name": "껍데기 까기",
+    "node_type": "EVENT",
+    "narrative_variants": [
+      {
+        "tone": "OUTSIDER",
+        "min_erosion": 0,
+        "max_erosion": 100,
+        "text": {
+          "environment": "도료의 정체를 알아차린 뒤에도 일은 남아 있다. 악취를 견딘다면 더 큰 돈을 벌 수 있다.",
+          "psychology": "혐오감이 수익률과 씨름하기 시작한다.",
+          "phenomenon": "2단계. 작업 수락 시 3단계로 진행."
+        }
+      }
+    ],
+    "choices": [
+      {
+        "choice_id": "simple_job",
+        "text": "일은 간단하다",
+        "next_room_id": "is3_event_11_survival_stage3",
+        "transition_text": "오리지늄각뿔 3을 투자해 70% 확률로 8을 돌려받는다.",
+        "required_ingots_min": 3,
+        "ingots_change": -3,
+        "success_chance_percent": 70,
+        "success_ingots_change": 8
+      },
+      {
+        "choice_id": "leave",
+        "text": "떠난다",
+        "next_room_id": "__EXIT__",
+        "transition_text": "냄새와 정체를 모두 알게 된 이상 더는 일할 생각이 없다."
+      }
+    ],
+    "spawn_conditions": {
+      "floors": [
+        4
+      ],
+      "zones": [
+        "zone_hotbed"
+      ]
+    },
+    "source_ref": "11. 껍데기 까기",
+    "source_subtitle": "생존을 위해",
+    "source_encounter_key": "인카운터_11",
+    "source_image_primary": "source/인카운터-분활/인카운터_11/Internet_20260312_082734_37.webp",
+    "source_image_refs": [
+      "source/인카운터-분활/인카운터_11/Internet_20260312_082734_37.webp",
+      "source/인카운터-분활/인카운터_11/Internet_20260312_082734_38.webp",
+      "source/인카운터-분활/인카운터_11/Internet_20260312_082734_39.webp"
+    ]
+  },
+  {
+    "room_id": "is3_event_11_survival_stage3",
+    "display_name": "껍데기 까기",
+    "node_type": "EVENT",
+    "narrative_variants": [
+      {
+        "tone": "OUTSIDER",
+        "min_erosion": 0,
+        "max_erosion": 100,
+        "text": {
+          "environment": "채집은 더 익숙해졌지만, 껍데기를 긁을 때마다 어디선가 흐느끼는 소리가 들리는 듯하다.",
+          "psychology": "익숙함은 죄책감을 마비시키지만 완전히 지워주진 않는다.",
+          "phenomenon": "3단계 최종 보수 선택."
+        }
+      }
+    ],
+    "choices": [
+      {
+        "choice_id": "deep_job",
+        "text": "더 깊이 관여한다",
+        "next_room_id": "__EXIT__",
+        "transition_text": "오리지늄각뿔 10을 투자해 50% 확률로 25를 얻는다.",
+        "required_ingots_min": 10,
+        "ingots_change": -10,
+        "success_chance_percent": 50,
+        "success_ingots_change": 25
+      },
+      {
+        "choice_id": "leave",
+        "text": "떠난다",
+        "next_room_id": "__EXIT__",
+        "transition_text": "확신할 수 없는 소리를 뒤로하고 동굴을 빠져나온다."
+      }
+    ],
+    "spawn_conditions": {
+      "floors": [
+        4
+      ],
+      "zones": [
+        "zone_hotbed"
+      ]
+    },
+    "source_ref": "11. 껍데기 까기",
+    "source_subtitle": "생존을 위해",
+    "source_encounter_key": "인카운터_11",
+    "source_image_primary": "source/인카운터-분활/인카운터_11/Internet_20260312_082734_37.webp",
+    "source_image_refs": [
+      "source/인카운터-분활/인카운터_11/Internet_20260312_082734_37.webp",
+      "source/인카운터-분활/인카운터_11/Internet_20260312_082734_38.webp",
+      "source/인카운터-분활/인카운터_11/Internet_20260312_082734_39.webp"
+    ]
+  },
+  {
+    "room_id": "is3_event_12_reverse_empathy",
+    "display_name": "비전",
+    "node_type": "EVENT",
+    "narrative_variants": [
+      {
+        "tone": "OUTSIDER",
+        "min_erosion": 0,
+        "max_erosion": 100,
+        "text": {
+          "environment": "심해 신도의 거주지에 잠입하자 인간과 시테러가 미묘한 공존을 유지하는 장면이 펼쳐진다. 먹이만 충분하면 공격성도 낮아진다.",
+          "psychology": "통제 가능한 공존처럼 보여도, 한 발만 늦으면 곧 먹잇감이 된다.",
+          "phenomenon": "먹이를 준비하면 후속 먹이 선택 노드로 이동."
+        }
+      }
+    ],
+    "choices": [
+      {
+        "choice_id": "prepare_feed",
+        "text": "먹이를 준비한다",
+        "next_room_id": "is3_event_12_reverse_empathy_feed",
+        "transition_text": "위험을 감수하고 시테러를 직접 상대할 준비를 한다.",
+        "required_hp_min": 2,
+        "hp_change": -2
+      },
+      {
+        "choice_id": "leave",
+        "text": "아무래도 떠나는 게 좋겠다",
+        "next_room_id": "__EXIT__",
+        "transition_text": "사육 현장을 더 오래 지켜보는 건 자살행위라고 판단한다."
+      }
+    ],
+    "spawn_conditions": {
+      "floors": [
+        3,
+        4,
+        5
+      ],
+      "zones": [
+        "zone_colony",
+        "zone_hotbed",
+        "zone_abyss"
+      ]
+    },
+    "source_ref": "12. 비전",
+    "source_subtitle": "역지사지",
+    "source_encounter_key": "인카운터_12",
+    "source_image_primary": "source/인카운터-분활/인카운터_12/Internet_20260312_082734_40.webp",
+    "source_image_refs": [
+      "source/인카운터-분활/인카운터_12/Internet_20260312_082734_40.webp",
+      "source/인카운터-분활/인카운터_12/Internet_20260312_082734_41.webp",
+      "source/인카운터-분활/인카운터_12/Internet_20260312_082734_42.webp",
+      "source/인카운터-분활/인카운터_12/Internet_20260312_082734_43.webp"
+    ]
+  },
+  {
+    "room_id": "is3_event_12_reverse_empathy_feed",
+    "display_name": "비전",
+    "node_type": "EVENT",
+    "narrative_variants": [
+      {
+        "tone": "OUTSIDER",
+        "min_erosion": 0,
+        "max_erosion": 100,
+        "text": {
+          "environment": "먹이는 준비되었다. 어떤 시테러에게 줄 것인지에 따라 보상이 달라진다.",
+          "psychology": "무엇을 먹이로 주느냐보다 누구를 먹일지 고르는 쪽이 더 불길하다.",
+          "phenomenon": "4개 보상 중 3개가 무작위 표시된다."
+        }
+      }
+    ],
+    "choices": [
+      {
+        "choice_id": "mimic_thrower",
+        "text": "의태 투척자에게 먹이를 준다",
+        "next_room_id": "is3_event_12_reverse_empathy_retry",
+        "transition_text": "의태 투척자는 기대 이상으로 순순했고, 답례로 새 전력이 합류한다.",
+        "add_tags": [
+          "GAIN_RANDOM_OPERATOR_TWO_CLASSES"
+        ]
+      },
+      {
+        "choice_id": "shore_spirit",
+        "text": "물가의 영혼에게 먹이를 준다",
+        "next_room_id": "is3_event_12_reverse_empathy_retry",
+        "transition_text": "위험한 접근 끝에 더 큰 생존 여유를 얻는다.",
+        "max_hp_change": 1
+      },
+      {
+        "choice_id": "floating_drifter",
+        "text": "부유의 표류체에게 먹이를 준다",
+        "next_room_id": "is3_event_12_reverse_empathy_retry",
+        "transition_text": "촉수 사이에서 열쇠 하나가 굴러 나온다.",
+        "keys_change": 1
+      },
+      {
+        "choice_id": "lantern_beast",
+        "text": "등불을 좇는 개체에게 먹이를 준다",
+        "next_room_id": "is3_event_12_reverse_empathy_retry",
+        "transition_text": "먹이값으로 등불 10을 돌려받는다.",
+        "lantern_change": 10
+      }
+    ],
+    "spawn_conditions": {
+      "floors": [
+        3,
+        4,
+        5
+      ],
+      "zones": [
+        "zone_colony",
+        "zone_hotbed",
+        "zone_abyss"
+      ]
+    },
+    "source_ref": "12. 비전",
+    "source_subtitle": "역지사지",
+    "choice_pool_rule": "show_3_of_4",
+    "source_encounter_key": "인카운터_12",
+    "source_image_primary": "source/인카운터-분활/인카운터_12/Internet_20260312_082734_40.webp",
+    "source_image_refs": [
+      "source/인카운터-분활/인카운터_12/Internet_20260312_082734_40.webp",
+      "source/인카운터-분활/인카운터_12/Internet_20260312_082734_41.webp",
+      "source/인카운터-분활/인카운터_12/Internet_20260312_082734_42.webp",
+      "source/인카운터-분활/인카운터_12/Internet_20260312_082734_43.webp"
+    ]
+  },
+  {
+    "room_id": "is3_event_12_reverse_empathy_retry",
+    "display_name": "비전",
+    "node_type": "EVENT",
+    "narrative_variants": [
+      {
+        "tone": "OUTSIDER",
+        "min_erosion": 0,
+        "max_erosion": 100,
+        "text": {
+          "environment": "양동이를 통째로 삼킬 뻔한 순간을 넘기고도, 아직 더 시도해 볼 수는 있다.",
+          "psychology": "한 번의 성공이 더 큰 욕심을 부르고, 그 욕심이 다시 이빨을 부른다.",
+          "phenomenon": "성공 시 먹이 선택 노드로 루프."
+        }
+      }
+    ],
+    "choices": [
+      {
+        "choice_id": "try_again",
+        "text": "더 줘볼까?",
+        "next_room_id": "is3_event_12_reverse_empathy_feed",
+        "transition_text": "목표 HP 2를 더 소모하고 50% 확률로 다시 먹이 선택으로 돌아간다.",
+        "required_hp_min": 2,
+        "hp_change": -2,
+        "success_chance_percent": 50
+      },
+      {
+        "choice_id": "leave",
+        "text": "아무래도 떠나는 게 좋겠다",
+        "next_room_id": "__EXIT__",
+        "transition_text": "이번엔 정말 더 늦기 전에 물러난다."
+      }
+    ],
+    "spawn_conditions": {
+      "floors": [
+        3,
+        4,
+        5
+      ],
+      "zones": [
+        "zone_colony",
+        "zone_hotbed",
+        "zone_abyss"
+      ]
+    },
+    "source_ref": "12. 비전",
+    "source_subtitle": "역지사지",
+    "source_encounter_key": "인카운터_12",
+    "source_image_primary": "source/인카운터-분활/인카운터_12/Internet_20260312_082734_40.webp",
+    "source_image_refs": [
+      "source/인카운터-분활/인카운터_12/Internet_20260312_082734_40.webp",
+      "source/인카운터-분활/인카운터_12/Internet_20260312_082734_41.webp",
+      "source/인카운터-분활/인카운터_12/Internet_20260312_082734_42.webp",
+      "source/인카운터-분활/인카운터_12/Internet_20260312_082734_43.webp"
+    ]
+  },
+  {
+    "room_id": "is3_event_13_conviction",
+    "display_name": "성상",
+    "node_type": "EVENT",
+    "narrative_variants": [
+      {
+        "tone": "OUTSIDER",
+        "min_erosion": 0,
+        "max_erosion": 100,
+        "text": {
+          "environment": "심해 신도들의 습격으로 무너진 무기고 잔해 속에서 재판관들은 건져낸 물자를 팔아 손실을 메우고 있다. 당신 역시 더미를 뒤질 수 있다.",
+          "psychology": "단순한 매매였던 일은 금세 신념의 값을 묻는 시험으로 바뀐다.",
+          "phenomenon": "주사위 6 이상이면 즉시 랜덤 소장품 1개 획득."
+        }
+      }
+    ],
+    "choices": [
+      {
+        "choice_id": "pay_and_search",
+        "text": "돈을 지불한다",
+        "next_room_id": "is3_event_13_conviction_followup",
+        "transition_text": "오리지늄각뿔 6을 내고 뒤진 뒤, 6 이상이 뜨면 랜덤 소장품 1개로 종료된다. 실패 시 동기 선택 후속 단계로 이어진다.",
+        "required_ingots_min": 6,
+        "ingots_change": -6,
+        "skill_check": {
+          "type": "roll_gt",
+          "target": 5,
+          "consumes_dice": false
+        },
+        "success_add_tags": [
+          "GAIN_RANDOM_RELIC"
+        ]
+      },
+      {
+        "choice_id": "leave",
+        "text": "쓸데없는 참견은 안 하는 걸로",
+        "next_room_id": "__EXIT__",
+        "transition_text": "더미를 뒤지는 위험도, 신념을 묻는 시선도 모두 피한다."
+      }
+    ],
+    "spawn_conditions": {
+      "floors": [
+        4,
+        5
+      ],
+      "zones": [
+        "zone_hotbed",
+        "zone_abyss"
+      ]
+    },
+    "source_ref": "13. 성상",
+    "source_subtitle": "신념",
+    "source_encounter_key": "인카운터_13",
+    "source_image_primary": "source/인카운터-분활/인카운터_13/Internet_20260312_082734_44.webp",
+    "source_image_refs": [
+      "source/인카운터-분활/인카운터_13/Internet_20260312_082734_44.webp",
+      "source/인카운터-분활/인카운터_13/Internet_20260312_082734_45.webp",
+      "source/인카운터-분활/인카운터_13/Internet_20260312_082734_46.webp",
+      "source/인카운터-분활/인카운터_13/Internet_20260312_082734_47.webp",
+      "source/인카운터-분활/인카운터_13/Internet_20260312_082734_48.webp",
+      "source/인카운터-분활/인카운터_13/Internet_20260312_082734_49.webp",
+      "source/인카운터-분활/인카운터_13/Internet_20260312_082734_50.webp"
+    ]
+  },
+  {
+    "room_id": "is3_event_13_conviction_followup",
+    "display_name": "성상",
+    "node_type": "EVENT",
+    "narrative_variants": [
+      {
+        "tone": "OUTSIDER",
+        "min_erosion": 0,
+        "max_erosion": 100,
+        "text": {
+          "environment": "보물 더미 속 성인 조각상을 본 순간, 단순한 수색은 자기 신념을 밝히는 고백으로 변한다.",
+          "psychology": "명분은 네 가지지만 결과는 결국 같은 탐욕의 얼굴을 하고 있다.",
+          "phenomenon": "눈앞의 보물 선택지는 고정, 나머지 셋 중 하나가 추가된다. 실패해도 랜덤 소장품 1개는 지급된다."
+        }
+      }
+    ],
+    "choices": [
+      {
+        "choice_id": "treasure",
+        "text": "눈앞에 있는 보물을 위해",
+        "next_room_id": "__EXIT__",
+        "transition_text": "무슨 대답을 하더라도 결국 손엔 랜덤 소장품 하나가 남는다.",
+        "add_tags": [
+          "GAIN_RANDOM_RELIC"
+        ]
+      },
+      {
+        "choice_id": "truth",
+        "text": "사건의 진실에 다가가기 위해",
+        "next_room_id": "__EXIT__",
+        "transition_text": "진실을 택해도 끝엔 랜덤 소장품을 손에 쥔다.",
+        "required_ingots_min": 2,
+        "ingots_change": -2,
+        "add_tags": [
+          "GAIN_RANDOM_RELIC"
+        ]
+      },
+      {
+        "choice_id": "exterminate",
+        "text": "시본을 섬멸하기 위해",
+        "next_room_id": "__EXIT__",
+        "transition_text": "전념의 동기도 결국 보물 하나로 귀결된다.",
+        "add_tags": [
+          "GAIN_RANDOM_RELIC"
+        ]
+      },
+      {
+        "choice_id": "protect_iberia",
+        "text": "이베리아 사람들을 지키기 위해",
+        "next_room_id": "__EXIT__",
+        "transition_text": "희생의 명분을 택해도 보상은 같은 형태로 남는다.",
+        "required_dice_echo_min": 1,
+        "dice_echo_change": -1,
+        "add_tags": [
+          "GAIN_RANDOM_RELIC"
+        ]
+      }
+    ],
+    "spawn_conditions": {
+      "floors": [
+        4,
+        5
+      ],
+      "zones": [
+        "zone_hotbed",
+        "zone_abyss"
+      ]
+    },
+    "source_ref": "13. 성상",
+    "source_subtitle": "신념",
+    "choice_pool_rule": "treasure_fixed_plus_1_of_3",
+    "source_encounter_key": "인카운터_13",
+    "source_image_primary": "source/인카운터-분활/인카운터_13/Internet_20260312_082734_44.webp",
+    "source_image_refs": [
+      "source/인카운터-분활/인카운터_13/Internet_20260312_082734_44.webp",
+      "source/인카운터-분활/인카운터_13/Internet_20260312_082734_45.webp",
+      "source/인카운터-분활/인카운터_13/Internet_20260312_082734_46.webp",
+      "source/인카운터-분활/인카운터_13/Internet_20260312_082734_47.webp",
+      "source/인카운터-분활/인카운터_13/Internet_20260312_082734_48.webp",
+      "source/인카운터-분활/인카운터_13/Internet_20260312_082734_49.webp",
+      "source/인카운터-분활/인카운터_13/Internet_20260312_082734_50.webp"
+    ]
+  },
+  {
+    "room_id": "is3_event_14_right_and_wrong",
+    "display_name": "신도의 모습",
+    "node_type": "EVENT",
+    "narrative_variants": [
+      {
+        "tone": "OUTSIDER",
+        "min_erosion": 0,
+        "max_erosion": 100,
+        "text": {
+          "environment": "시테러에 포위된 이베리아인을 구해 주자 그는 반드시 보답하겠다고 약속한다. 선교사인지 심해 신도인지 확신은 들지 않는다.",
+          "psychology": "선의는 빛의 양에 따라 서로 다른 신앙의 얼굴을 드러낸다.",
+          "phenomenon": "등불 50 이상 / 미만에 따라 후속 상자 선택이 달라진다."
+        }
+      }
+    ],
+    "choices": [
+      {
+        "choice_id": "accept_bright",
+        "text": "흔쾌히 받아들인다",
+        "next_room_id": "is3_event_14_right_and_wrong_bright",
+        "transition_text": "등불이 충분하다면 그는 재판소 문양이 새겨진 상자를 내민다.",
+        "required_lantern_min": 50
+      },
+      {
+        "choice_id": "accept_dark",
+        "text": "흔쾌히 받아들인다",
+        "next_room_id": "is3_event_14_right_and_wrong_dark",
+        "transition_text": "등불이 부족하면 그는 축축하고 불길한 상자를 꺼내 든다.",
+        "required_lantern_max": 49
+      },
+      {
+        "choice_id": "decline",
+        "text": "보답을 바라지 않는다",
+        "next_room_id": "__EXIT__",
+        "transition_text": "애초에 이 구원에서 대가를 바라지 않았다고 선을 긋는다."
+      }
+    ],
+    "spawn_conditions": {
+      "floors": [
+        4,
+        5
+      ],
+      "zones": [
+        "zone_hotbed",
+        "zone_abyss"
+      ]
+    },
+    "source_ref": "14. 신도의 모습",
+    "source_subtitle": "옳고 그름",
+    "source_encounter_key": "인카운터_14",
+    "source_image_primary": "source/인카운터-분활/인카운터_14/Internet_20260312_082734_51.webp",
+    "source_image_refs": [
+      "source/인카운터-분활/인카운터_14/Internet_20260312_082734_51.webp",
+      "source/인카운터-분활/인카운터_14/Internet_20260312_082734_52.webp",
+      "source/인카운터-분활/인카운터_14/Internet_20260312_082734_53.webp",
+      "source/인카운터-분활/인카운터_14/Internet_20260312_082734_54.webp",
+      "source/인카운터-분활/인카운터_14/Internet_20260312_082734_55.webp"
+    ]
+  },
+  {
+    "room_id": "is3_event_14_right_and_wrong_bright",
+    "display_name": "신도의 모습",
+    "node_type": "EVENT",
+    "narrative_variants": [
+      {
+        "tone": "OUTSIDER",
+        "min_erosion": 0,
+        "max_erosion": 100,
+        "text": {
+          "environment": "그는 당신을 친구라 부르며 재판소 표식이 찍힌 상자 두 개를 꺼낸다.",
+          "psychology": "같은 감사도 빛 아래선 아직 인간적인 형태를 유지한다.",
+          "phenomenon": "전투/모험 계열 랜덤 소장품 선택."
+        }
+      }
+    ],
+    "choices": [
+      {
+        "choice_id": "combat_box",
+        "text": "검과 총이 그려진 상자를 고른다",
+        "next_room_id": "__EXIT__",
+        "transition_text": "전투 보조 계열 랜덤 소장품을 받는다.",
+        "add_tags": [
+          "GAIN_RANDOM_RELIC_COMBAT_GEAR"
+        ]
+      },
+      {
+        "choice_id": "survival_box",
+        "text": "등불이 그려진 상자를 고른다",
+        "next_room_id": "__EXIT__",
+        "transition_text": "모험 보조 계열 랜덤 소장품을 받는다.",
+        "add_tags": [
+          "GAIN_RANDOM_RELIC_SURVIVAL_AID"
+        ]
+      }
+    ],
+    "spawn_conditions": {
+      "floors": [
+        4,
+        5
+      ],
+      "zones": [
+        "zone_hotbed",
+        "zone_abyss"
+      ],
+      "note": "등불 50 이상"
+    },
+    "source_ref": "14. 신도의 모습",
+    "source_subtitle": "옳고 그름",
+    "source_encounter_key": "인카운터_14",
+    "source_image_primary": "source/인카운터-분활/인카운터_14/Internet_20260312_082734_51.webp",
+    "source_image_refs": [
+      "source/인카운터-분활/인카운터_14/Internet_20260312_082734_51.webp",
+      "source/인카운터-분활/인카운터_14/Internet_20260312_082734_52.webp",
+      "source/인카운터-분활/인카운터_14/Internet_20260312_082734_53.webp",
+      "source/인카운터-분활/인카운터_14/Internet_20260312_082734_54.webp",
+      "source/인카운터-분활/인카운터_14/Internet_20260312_082734_55.webp"
+    ]
+  },
+  {
+    "room_id": "is3_event_14_right_and_wrong_dark",
+    "display_name": "신도의 모습",
+    "node_type": "EVENT",
+    "narrative_variants": [
+      {
+        "tone": "OUTSIDER",
+        "min_erosion": 0,
+        "max_erosion": 100,
+        "text": {
+          "environment": "그는 당신을 동족이라 부르며 처음 보는 문양이 그려진 축축한 상자 두 개를 내민다.",
+          "psychology": "빛이 모자라면 감사조차 곧장 저주로 비틀린다.",
+          "phenomenon": "등불 50 미만 전용 상자 선택."
+        }
+      }
+    ],
+    "choices": [
+      {
+        "choice_id": "prayer_box",
+        "text": "기도하는 손이 그려진 상자를 고른다",
+        "next_room_id": "__EXIT__",
+        "transition_text": "저주받은 소장품을 얻게 되지만 대신 주사위가 늘어난다.",
+        "add_tags": [
+          "GAIN_RANDOM_RELIC_CURSED"
+        ],
+        "dice_echo_change": 3
+      },
+      {
+        "choice_id": "key_box",
+        "text": "열쇠가 그려진 상자를 고른다",
+        "next_room_id": "__EXIT__",
+        "transition_text": "저주받은 소장품과 함께 열쇠 둘이 남는다.",
+        "add_tags": [
+          "GAIN_RANDOM_RELIC_CURSED"
+        ],
+        "keys_change": 2
+      }
+    ],
+    "spawn_conditions": {
+      "floors": [
+        4,
+        5
+      ],
+      "zones": [
+        "zone_hotbed",
+        "zone_abyss"
+      ],
+      "note": "등불 50 미만"
+    },
+    "source_ref": "14. 신도의 모습",
+    "source_subtitle": "옳고 그름",
+    "source_encounter_key": "인카운터_14",
+    "source_image_primary": "source/인카운터-분활/인카운터_14/Internet_20260312_082734_51.webp",
+    "source_image_refs": [
+      "source/인카운터-분활/인카운터_14/Internet_20260312_082734_51.webp",
+      "source/인카운터-분활/인카운터_14/Internet_20260312_082734_52.webp",
+      "source/인카운터-분활/인카운터_14/Internet_20260312_082734_53.webp",
+      "source/인카운터-분활/인카운터_14/Internet_20260312_082734_54.webp",
+      "source/인카운터-분활/인카운터_14/Internet_20260312_082734_55.webp"
+    ]
+  },
+  {
+    "room_id": "is3_event_15_kings_absence",
+    "display_name": "왕의 박물관",
+    "node_type": "EVENT",
+    "narrative_variants": [
+      {
+        "tone": "OUTSIDER",
+        "min_erosion": 0,
+        "max_erosion": 100,
+        "text": {
+          "environment": "사람도 시테러도 없는 이베리아 도심 한가운데, 이름 없는 왕들을 기린다는 웅장한 박물관만이 남아 있다.",
+          "psychology": "왕을 기리는 장소인데 정작 왕의 이름은 어디에도 남아 있지 않다.",
+          "phenomenon": "왕들의 보물 탐색 실패 시 주사위 아이템 반복 수색 가능."
+        }
+      }
+    ],
+    "choices": [
+      {
+        "choice_id": "search_king",
+        "text": "왕들의 보물을 찾는다",
+        "next_room_id": "is3_event_15_kings_absence_retry",
+        "transition_text": "주사위를 굴려 6 이상이면 국왕의 소장품 1개를 얻고 종료된다. 실패하면 반복 수색 단계로 이어진다.",
+        "skill_check": {
+          "type": "roll_gte",
+          "target": 6,
+          "consumes_dice": false
+        },
+        "success_add_tags": [
+          "GAIN_RANDOM_RELIC_KING"
+        ]
+      },
+      {
+        "choice_id": "search_any",
+        "text": "보물을 찾는다",
+        "next_room_id": "__EXIT__",
+        "transition_text": "박물관 어딘가에서 쓸 만한 물건 하나를 챙긴다.",
+        "add_tags": [
+          "GAIN_RANDOM_RELIC"
+        ]
+      }
+    ],
+    "spawn_conditions": {
+      "floors": [
+        5
+      ],
+      "zones": [
+        "zone_abyss"
+      ]
+    },
+    "source_ref": "15. 왕의 박물관",
+    "source_subtitle": "왕들의 부재",
+    "source_encounter_key": "인카운터_15",
+    "source_image_primary": "source/인카운터-분활/인카운터_15/Internet_20260312_082734_56.webp",
+    "source_image_refs": [
+      "source/인카운터-분활/인카운터_15/Internet_20260312_082734_56.webp",
+      "source/인카운터-분활/인카운터_15/Internet_20260312_082734_57.webp",
+      "source/인카운터-분활/인카운터_15/Internet_20260312_082734_58.webp",
+      "source/인카운터-분활/인카운터_15/Internet_20260312_082734_59.webp"
+    ]
+  },
+  {
+    "room_id": "is3_event_15_kings_absence_retry",
+    "display_name": "왕의 박물관",
+    "node_type": "EVENT",
+    "narrative_variants": [
+      {
+        "tone": "OUTSIDER",
+        "min_erosion": 0,
+        "max_erosion": 100,
+        "text": {
+          "environment": "특별한 보물을 바로 찾지는 못했다. 하지만 아직 주사위가 남아 있다면 더 뒤져볼 수 있다.",
+          "psychology": "없는 이름을 찾는 수색은 점점 박물관 자체를 의심하게 만든다.",
+          "phenomenon": "주사위 아이템이 남아 있는 동안 자기 자신으로 루프."
+        }
+      }
+    ],
+    "choices": [
+      {
+        "choice_id": "search_again",
+        "text": "왕들의 보물을 계속 찾는다",
+        "next_room_id": "is3_event_15_kings_absence_retry",
+        "transition_text": "주사위 1개를 소모해 다시 찾는다. 성공 시 국왕의 소장품 1개를 얻는다.",
+        "required_dice_echo_min": 1,
+        "dice_echo_change": -1,
+        "skill_check": {
+          "type": "roll_gte",
+          "target": 6,
+          "consumes_dice": true
+        },
+        "success_add_tags": [
+          "GAIN_RANDOM_RELIC_KING"
+        ]
+      },
+      {
+        "choice_id": "leave",
+        "text": "이만 떠난다",
+        "next_room_id": "__EXIT__",
+        "transition_text": "더 이상의 수색은 무의미하다고 보고 박물관을 떠난다."
+      }
+    ],
+    "spawn_conditions": {
+      "floors": [
+        5
+      ],
+      "zones": [
+        "zone_abyss"
+      ]
+    },
+    "source_ref": "15. 왕의 박물관",
+    "source_subtitle": "왕들의 부재",
+    "source_encounter_key": "인카운터_15",
+    "source_image_primary": "source/인카운터-분활/인카운터_15/Internet_20260312_082734_56.webp",
+    "source_image_refs": [
+      "source/인카운터-분활/인카운터_15/Internet_20260312_082734_56.webp",
+      "source/인카운터-분활/인카운터_15/Internet_20260312_082734_57.webp",
+      "source/인카운터-분활/인카운터_15/Internet_20260312_082734_58.webp",
+      "source/인카운터-분활/인카운터_15/Internet_20260312_082734_59.webp"
+    ]
+  },
+  {
+    "room_id": "is3_event_16_duk_appeal_test",
+    "display_name": "밉살스러운 사장",
+    "node_type": "EVENT",
+    "narrative_variants": [
+      {
+        "tone": "OUTSIDER",
+        "min_erosion": 0,
+        "max_erosion": 100,
+        "text": {
+          "environment": "쇠퇴한 문명 속에서도 덕로드는 심해 신도와 태연히 거래 중이다. 저 거래를 그냥 두는 게 맞을까?",
+          "psychology": "덕로드 특유의 무책임한 태도는 참견 욕구와 무관심 사이를 흔든다.",
+          "phenomenon": "특수 전투 직면."
+        }
+      }
+    ],
+    "choices": [
+      {
+        "choice_id": "interrupt_trade",
+        "text": "거래를 방해한다",
+        "next_room_id": "combat_is3_event_16_duk_appeal_test",
+        "transition_text": "적의 친구는 곧 나의 적이라는 판단과 함께 전투로 돌입한다.",
+        "source_forced_combat_ref": "SPECIAL_COMBAT_DUK_APPEAL_TEST",
+        "add_tags": [
+          "START_SPECIAL_COMBAT"
+        ]
+      },
+      {
+        "choice_id": "ignore_trade",
+        "text": "알게 뭐야?",
+        "next_room_id": "__EXIT__",
+        "transition_text": "불쾌하지만 굳이 끼어들진 않는다."
+      },
+      {
+        "choice_id": "leave",
+        "text": "쓸데없는 참견은 안 하는 걸로",
+        "next_room_id": "__EXIT__",
+        "transition_text": "문제는 보였지만 굳이 건드리지 않는다."
+      }
+    ],
+    "spawn_conditions": {
+      "floors": [
+        2,
+        3
+      ],
+      "zones": [
+        "zone_trench",
+        "zone_colony"
+      ]
+    },
+    "source_ref": "16. 밉살스러운 사장",
+    "source_subtitle": "덕력 테스트",
+    "source_encounter_key": "인카운터_16",
+    "source_image_primary": "source/인카운터-분활/인카운터_16/Internet_20260312_082734_60.webp",
+    "source_image_refs": [
+      "source/인카운터-분활/인카운터_16/Internet_20260312_082734_60.webp",
+      "source/인카운터-분활/인카운터_16/Internet_20260312_082734_61.webp",
+      "source/인카운터-분활/인카운터_16/Internet_20260312_082734_62.webp",
+      "source/인카운터-분활/인카운터_16/Internet_20260312_082734_63.webp"
+    ]
+  },
+  {
+    "room_id": "is3_event_17_bodyguard",
+    "display_name": "보디가드",
+    "node_type": "EVENT",
+    "narrative_variants": [
+      {
+        "tone": "OUTSIDER",
+        "min_erosion": 0,
+        "max_erosion": 100,
+        "text": {
+          "environment": "휴식 중 덕로드를 다시 만났다. 곁의 고프닉은 심심한 듯 노래를 흥얼거리고 있다.",
+          "psychology": "심심풀이를 위해 주먹을 섞는 건 덕로드 주변에선 이상한 일도 아니다.",
+          "phenomenon": "특수 전투 직면."
+        }
+      }
+    ],
+    "choices": [
+      {
+        "choice_id": "warmup",
+        "text": "몸이나 풀어볼까?",
+        "next_room_id": "combat_is3_event_17_bodyguard",
+        "transition_text": "가드를 올리자 고프닉이 곧장 주먹을 휘두르며 달려든다.",
+        "source_forced_combat_ref": "SPECIAL_COMBAT_BODYGUARD",
+        "add_tags": [
+          "START_SPECIAL_COMBAT"
+        ]
+      },
+      {
+        "choice_id": "ignore",
+        "text": "신경 끈다",
+        "next_room_id": "__EXIT__",
+        "transition_text": "고프닉의 무료함을 굳이 달래 줄 이유는 없다."
+      }
+    ],
+    "spawn_conditions": {
+      "floors": [
+        3,
+        4
+      ],
+      "zones": [
+        "zone_colony",
+        "zone_hotbed"
+      ]
+    },
+    "source_ref": "17. 보디가드",
+    "source_subtitle": "심심풀이",
+    "source_encounter_key": "인카운터_17",
+    "source_image_primary": "source/인카운터-분활/인카운터_17/Internet_20260312_082734_64.webp",
+    "source_image_refs": [
+      "source/인카운터-분활/인카운터_17/Internet_20260312_082734_64.webp",
+      "source/인카운터-분활/인카운터_17/Internet_20260312_082734_65.webp",
+      "source/인카운터-분활/인카운터_17/Internet_20260312_082734_66.webp",
+      "source/인카운터-분활/인카운터_17/Internet_20260312_082734_67.webp"
+    ]
+  },
+  {
+    "room_id": "is3_event_18_business_empire",
+    "display_name": "주인과 하인",
+    "node_type": "EVENT",
+    "narrative_variants": [
+      {
+        "tone": "OUTSIDER",
+        "min_erosion": 0,
+        "max_erosion": 100,
+        "text": {
+          "environment": "덕로드가 새 부하들을 데리고 나타나 다짜고짜 길을 비키라고 윽박지른다. 이유는 당신이 그의 비즈니스를 방해했다는 것.",
+          "psychology": "한 번 얽힌 장사는 결국 무력으로 마감된다.",
+          "phenomenon": "승리 시 현재 보유 유물 복제."
+        }
+      }
+    ],
+    "choices": [
+      {
+        "choice_id": "fight_back",
+        "text": "내가 왜? 오히려 그쪽이 내 길을 막았거든",
+        "next_room_id": "combat_is3_event_18_business_empire",
+        "transition_text": "욕심 끝없는 오리를 참교육하겠다며 전투에 들어간다.",
+        "source_forced_combat_ref": "SPECIAL_COMBAT_BUSINESS_EMPIRE",
+        "add_tags": [
+          "START_SPECIAL_COMBAT",
+          "ON_COMBAT_VICTORY_DUPLICATE_RELIC"
+        ]
+      },
+      {
+        "choice_id": "leave",
+        "text": "쓸데없는 참견은 안 하는 걸로",
+        "next_room_id": "__EXIT__",
+        "transition_text": "말다툼만 남기고 자리를 피한다."
+      }
+    ],
+    "spawn_conditions": {
+      "floors": [
+        5
+      ],
+      "zones": [
+        "zone_abyss"
+      ]
+    },
+    "source_ref": "18. 주인과 하인",
+    "source_subtitle": "비즈니스 제국?",
+    "source_encounter_key": "인카운터_18",
+    "source_image_primary": "source/인카운터-분활/인카운터_18/Internet_20260312_082734_68.webp",
+    "source_image_refs": [
+      "source/인카운터-분활/인카운터_18/Internet_20260312_082734_68.webp",
+      "source/인카운터-분활/인카운터_18/Internet_20260312_082734_69.webp",
+      "source/인카운터-분활/인카운터_18/Internet_20260312_082734_70.webp",
+      "source/인카운터-분활/인카운터_18/Internet_20260312_082734_71.webp"
+    ]
+  },
+  {
+    "room_id": "is3_event_19_instant_printing",
+    "display_name": "민간 기술",
+    "node_type": "EVENT",
+    "narrative_variants": [
+      {
+        "tone": "OUTSIDER",
+        "min_erosion": 0,
+        "max_erosion": 100,
+        "text": {
+          "environment": "해변에서 좌식 테이블 크기의 자동 추첨기를 발견했다. 결제 수단은 많지만 지금 가능한 건 코인 투입뿐이다.",
+          "psychology": "값싼 오락은 언제나 바닥난 인내심을 정확히 찌른다.",
+          "phenomenon": "첫 투입 후 럭키 펀치가 아니면 반복 단계로 이어진다."
+        }
+      }
+    ],
+    "choices": [
+      {
+        "choice_id": "insert_coin",
+        "text": "코인을 투입한다",
+        "next_room_id": "is3_event_19_instant_printing_retry",
+        "transition_text": "오리지늄각뿔 3을 넣으면 꽝이거나, 열쇠/주사위/실드/랜덤 소장품 중 하나를 얻는다. 럭키 펀치가 뜨면 대신 오리지늄각뿔 7을 받고 종료되고, 아니면 한 번 더 넣을지 결정할 수 있다.",
+        "required_ingots_min": 3,
+        "ingots_change": -3,
+        "outcome_pool": [
+          {
+            "keys_change": 1
+          },
+          {
+            "dice_echo_change": 1
+          },
+          {
+            "shield_change": 1
+          },
+          {
+            "add_tags": [
+              "GAIN_RANDOM_RELIC"
+            ]
+          },
+          {
+            "ingots_change": 7,
+            "tag": "LUCKY_PUNCH_END"
+          }
+        ],
+        "outcome_next_room_overrides": [
+          {
+            "tag": "LUCKY_PUNCH_END",
+            "next_room_id": "__EXIT__"
+          }
+        ]
+      },
+      {
+        "choice_id": "leave",
+        "text": "허비할 시간이 없다",
+        "next_room_id": "__EXIT__",
+        "transition_text": "기계가 토해낸 코인을 몇 번 주워 모은 뒤 오리지늄각뿔 4를 챙겨 떠난다.",
+        "ingots_change": 4
+      }
+    ],
+    "spawn_conditions": {
+      "floors": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "note": "흥미진진 노드"
+    },
+    "source_ref": "19. 민간 기술",
+    "source_subtitle": "즉석 프린팅",
+    "source_encounter_key": "인카운터_19",
+    "source_image_primary": "source/인카운터-분활/인카운터_19/Internet_20260312_082734_72.webp",
+    "source_image_refs": [
+      "source/인카운터-분활/인카운터_19/Internet_20260312_082734_72.webp",
+      "source/인카운터-분활/인카운터_19/Internet_20260312_082734_73.webp",
+      "source/인카운터-분활/인카운터_19/Internet_20260312_082734_74.webp",
+      "source/인카운터-분활/인카운터_19/Internet_20260312_082734_75.webp",
+      "source/인카운터-분활/인카운터_19/Internet_20260312_082734_76.webp",
+      "source/인카운터-분활/인카운터_19/Internet_20260312_082734_77.webp"
+    ]
+  },
+  {
+    "room_id": "is3_event_19_instant_printing_retry",
+    "display_name": "민간 기술",
+    "node_type": "EVENT",
+    "narrative_variants": [
+      {
+        "tone": "OUTSIDER",
+        "min_erosion": 0,
+        "max_erosion": 100,
+        "text": {
+          "environment": "추첨기는 아직 멈추지 않았다. 럭키 펀치가 터질 때까지 한 번 더 코인을 넣어 볼 수도 있고, 여기서 만족하고 떠날 수도 있다.",
+          "psychology": "값싼 오락은 멈추는 쪽보다 한 번 더 누르는 쪽을 늘 더 쉽게 만든다.",
+          "phenomenon": "반복 투입 루프. 럭키 펀치가 아니면 같은 단계로 되돌아온다."
+        }
+      }
+    ],
+    "choices": [
+      {
+        "choice_id": "insert_coin_again",
+        "text": "코인을 하나 더 투입한다",
+        "next_room_id": "is3_event_19_instant_printing_retry",
+        "transition_text": "오리지늄각뿔 3을 다시 넣는다. 럭키 펀치가 아니면 기계는 또 한 번 결정을 요구한다.",
+        "required_ingots_min": 3,
+        "ingots_change": -3,
+        "outcome_pool": [
+          {
+            "keys_change": 1
+          },
+          {
+            "dice_echo_change": 1
+          },
+          {
+            "shield_change": 1
+          },
+          {
+            "add_tags": [
+              "GAIN_RANDOM_RELIC"
+            ]
+          },
+          {
+            "ingots_change": 7,
+            "tag": "LUCKY_PUNCH_END"
+          }
+        ],
+        "outcome_next_room_overrides": [
+          {
+            "tag": "LUCKY_PUNCH_END",
+            "next_room_id": "__EXIT__"
+          }
+        ]
+      },
+      {
+        "choice_id": "leave",
+        "text": "허비할 시간이 없다",
+        "next_room_id": "__EXIT__",
+        "transition_text": "기계 앞에서 한 발 물러서며 남은 시간과 오리지늄각뿔을 챙긴다."
+      }
+    ],
+    "spawn_conditions": {
+      "floors": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "note": "흥미진진 노드"
+    },
+    "source_ref": "19. 민간 기술",
+    "source_subtitle": "즉석 프린팅",
+    "source_encounter_key": "인카운터_19",
+    "source_image_primary": "source/인카운터-분활/인카운터_19/Internet_20260312_082734_72.webp",
+    "source_image_refs": [
+      "source/인카운터-분활/인카운터_19/Internet_20260312_082734_72.webp",
+      "source/인카운터-분활/인카운터_19/Internet_20260312_082734_73.webp",
+      "source/인카운터-분활/인카운터_19/Internet_20260312_082734_74.webp",
+      "source/인카운터-분활/인카운터_19/Internet_20260312_082734_75.webp",
+      "source/인카운터-분활/인카운터_19/Internet_20260312_082734_76.webp",
+      "source/인카운터-분활/인카운터_19/Internet_20260312_082734_77.webp"
+    ]
+  },
+  {
+    "room_id": "is3_event_20_late_gift",
+    "display_name": "늦은 선물",
+    "node_type": "EVENT",
+    "narrative_variants": [
+      {
+        "tone": "OUTSIDER",
+        "min_erosion": 0,
+        "max_erosion": 100,
+        "text": {
+          "environment": "출항하던 부모에게 소원을 빌던 아이들의 풍습이, 소원 메모지가 붙은 말린 린수 몇 마리로만 남아 있다.",
+          "psychology": "아이들의 소원은 말라붙었어도, 고르지 못하게 만드는 미련은 그대로 남아 있다.",
+          "phenomenon": "기본 3개 제안, 적재적소 분대면 4개. 주사위 6 이상 보너스, 1이면 빗나감."
+        }
+      }
+    ],
+    "choices": [
+      {
+        "choice_id": "pick_offer_1",
+        "text": "소원장이 붙은 린수를 집는다 (제안 1)",
+        "next_room_id": "__EXIT__",
+        "transition_text": "고른 소장품을 획득한다. 6 이상이 뜨면 같은 보상에 소장품 1개가 추가되고, 1이 뜨면 다른 랜덤 소장품으로 빗나간다.",
+        "add_tags": [
+          "GAIN_SELECTED_WISH_RELIC"
+        ],
+        "skill_check": {
+          "type": "roll_gte",
+          "target": 6,
+          "consumes_dice": false
+        },
+        "success_add_tags": [
+          "GAIN_EXTRA_RANDOM_RELIC"
+        ],
+        "failure_roll_value": 1,
+        "failure_add_tags": [
+          "GAIN_RANDOM_OTHER_RELIC"
+        ],
+        "offer_examples": [
+          "만개",
+          "제식 저항 도구",
+          "해초무침",
+          "낡은 악보",
+          "글로리 팩",
+          "드림바인드",
+          "블루 스카프"
+        ]
+      },
+      {
+        "choice_id": "pick_offer_2",
+        "text": "소원장이 붙은 린수를 집는다 (제안 2)",
+        "next_room_id": "__EXIT__",
+        "transition_text": "고른 소장품을 획득한다. 6 이상이 뜨면 같은 보상에 소장품 1개가 추가되고, 1이 뜨면 다른 랜덤 소장품으로 빗나간다.",
+        "add_tags": [
+          "GAIN_SELECTED_WISH_RELIC"
+        ],
+        "skill_check": {
+          "type": "roll_gte",
+          "target": 6,
+          "consumes_dice": false
+        },
+        "success_add_tags": [
+          "GAIN_EXTRA_RANDOM_RELIC"
+        ],
+        "failure_roll_value": 1,
+        "failure_add_tags": [
+          "GAIN_RANDOM_OTHER_RELIC"
+        ]
+      },
+      {
+        "choice_id": "pick_offer_3",
+        "text": "소원장이 붙은 린수를 집는다 (제안 3)",
+        "next_room_id": "__EXIT__",
+        "transition_text": "고른 소장품을 획득한다. 6 이상이 뜨면 같은 보상에 소장품 1개가 추가되고, 1이 뜨면 다른 랜덤 소장품으로 빗나간다.",
+        "add_tags": [
+          "GAIN_SELECTED_WISH_RELIC"
+        ],
+        "skill_check": {
+          "type": "roll_gte",
+          "target": 6,
+          "consumes_dice": false
+        },
+        "success_add_tags": [
+          "GAIN_EXTRA_RANDOM_RELIC"
+        ],
+        "failure_roll_value": 1,
+        "failure_add_tags": [
+          "GAIN_RANDOM_OTHER_RELIC"
+        ]
+      },
+      {
+        "choice_id": "pick_offer_4",
+        "text": "소원장이 붙은 린수를 집는다 (추가 제안)",
+        "next_room_id": "__EXIT__",
+        "transition_text": "적재적소 분대 효과가 있으면 한 칸 더 열린다.",
+        "add_tags": [
+          "GAIN_SELECTED_WISH_RELIC"
+        ],
+        "required_tags": [
+          "IBERIAN_CUSTOMS_UNDERSTOOD"
+        ],
+        "skill_check": {
+          "type": "roll_gte",
+          "target": 6,
+          "consumes_dice": false
+        },
+        "success_add_tags": [
+          "GAIN_EXTRA_RANDOM_RELIC"
+        ],
+        "failure_roll_value": 1,
+        "failure_add_tags": [
+          "GAIN_RANDOM_OTHER_RELIC"
+        ]
+      }
+    ],
+    "spawn_conditions": {
+      "floors": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "note": "소원성취 노드"
+    },
+    "source_ref": "20. 늦은 선물",
+    "source_subtitle": "사라진 풍습",
+    "choice_pool_rule": "show_3_offers_plus_1_with_squad_bonus",
+    "source_encounter_key": "인카운터_20",
+    "source_image_primary": "source/인카운터-분활/인카운터_20/Internet_20260312_082734_78.webp",
+    "source_image_refs": [
+      "source/인카운터-분활/인카운터_20/Internet_20260312_082734_78.webp",
+      "source/인카운터-분활/인카운터_20/Internet_20260312_082734_79.webp",
+      "source/인카운터-분활/인카운터_20/Internet_20260312_082734_80.webp",
+      "source/인카운터-분활/인카운터_20/Internet_20260312_082734_81.webp",
+      "source/인카운터-분활/인카운터_20/Internet_20260312_082734_82.webp"
+    ]
+  }
+]
